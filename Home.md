@@ -1,7 +1,7 @@
 # Joe's Calculator Benchmark
 
 <table>
-<tr><th>Calculator</th><th>Score</th><th>Comments</th>
-<tr><td>Casio fx-4000p</d><td>257</td><td></td>
+<tr><th>Calculator</th><th>Score</th><th>Good</th><th>Bad</th>
+<tr><td>Casio fx-115ES Plus 2nd</d><td>124</td><td></td><td>No way to edit formula after you hit CALC</td>
 </table>
 
