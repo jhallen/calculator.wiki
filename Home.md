@@ -6,7 +6,7 @@ So here is the benchmark problem: you have a table of pairs of numbers, A and B.
 
 The formulas are:
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=Y=X^2&plus;X-ln(X)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Y=A^2&plus;A-ln(A)" title="Y=A^2+A-ln(A)" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=Y=X^2&plus;X-ln(X)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Y=A^2&plus;A-ln(B)" title="Y=A^2+A-ln(B)" /></a>
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=Y=ln(B^2)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Y=ln(B^2)" title="Y=ln(B^2)" /></a>
 
