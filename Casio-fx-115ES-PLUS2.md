@@ -57,7 +57,7 @@ This calculator has Casio's textbook entry and display methods.  These are a rea
 
 This calculator has support for exact value arithmetic, including fractions, prime factorization, GCD, LCM, and recurring decimal entry and display.  It also has exact values for many trigonometric arguments, such as sin(15).
 
-This calculator supports complex numbers, and numeric integration and differentiation.
+This calculator supports complex numbers, and numeric integration, differentiation and a solver.
 
 This calculator has many functions, but very few are buried in menus.  They are all on the keys.  Notable exceptions include constants and conversions.
 
