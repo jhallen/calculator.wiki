@@ -1,6 +1,6 @@
 # Joe's Calculator Benchmark
 
-My calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a higher score.
+My calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a better score.
 
 So here is the benchmark problem: you have a table of pairs of numbers, A and B.  You must put these through formulas to produce two output numbers, X and Y.  I think this is a pretty representative problem- perhaps you have collected some data from an experiment, and need to transform this data before presenting it.
 
@@ -33,6 +33,8 @@ The raw score is number of keystrokes needed compute the transformed numbers inc
 Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it get a better store.
 
 The raw score is modified by somewhat subjective measures for the final score.
+
+So again, a lower score means the calculator makes you faster.
 
 <table>
 <tr><th>Calculator</th><th>Raw Score</th>
