@@ -45,7 +45,7 @@ Total is 122 keystrokes.
 
 ## Comments
 
-This non-programmable calculator retains some features from Casio's past formula programmables.  Of course, like most Casios since the fx-4000p, the input buffer is a really a single line program.  This calculator retains Casio's display separator (the symbol is usually a triangle, but in this calculator it's a colon) which allows multiple formulas per line, with pauses for viewing.  The Calc button takes the program you entered into the input buffer and automatically queries for variables which are used before they have been assigned.  If you instead hit "=", it executes the formulas, but without the automatic queries.
+This non-programmable calculator retains some features from Casio's past programmables.  Of course, like most Casios since the fx-4000p, the input buffer is a really a single line program.  This calculator retains Casio's display separator (the symbol is usually a triangle, but in this calculator it's a colon) which allows multiple formulas per line, with pauses for viewing.  The Calc button takes the program you entered and automatically queries for variables which are used before they have been assigned.  If you instead hit "=", it evaluates the formulas, but without the automatic prompting.
 
 ### Things I like
 
