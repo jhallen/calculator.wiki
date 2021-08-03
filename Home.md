@@ -1,6 +1,6 @@
 # Joe's Calculator Benchmark
 
-My calculator benchmark measures how fast you are using it, not the calculator's internal speed.  If the calculator has a fast to use user interface, then the calculator gets a higher score.
+My calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a higher score.
 
 So here is the benchmark problem: you have a table of pairs of numbers, A and B.  You must put these through formulas to produce two output numbers, X and Y.  I think this is a pretty representative problem- perhaps you have collected some data from an experiment, and need to transform this data before presenting it.
 
@@ -30,8 +30,12 @@ The numbers are:
 
 The raw score is number of keystrokes needed compute the transformed numbers including all setup and editing keys.  For example, each arrow key press counts.
 
-<table>
-<tr><th>Calculator</th><th>Raw Score</th><th>Good</th><th>Bad</th>
-<tr><td>Casio fx-115ES Plus 2nd</d><td>124</td><td></td><td>No way to edit formula after you hit CALC</td>
-</table>
+Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it get a better store.
 
+The raw score is modified by somewhat subjective measures for the final score.
+
+<table>
+<tr><th>Calculator</th><th>Raw Score</th>
+<tr><td>Casio fx-115ES Plus 2nd</d><td>124</td>
+<tr><td>TI-59</ts><td>157</td>
+</table>
