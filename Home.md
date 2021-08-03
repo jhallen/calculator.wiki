@@ -10,10 +10,6 @@ The formulas are:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=Y=ln(B^2)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Y=ln(B^2)" title="Y=ln(B^2)" /></a>
 
-X=A^2+A-ln(B)
-
-Y=ln(B^2)
-
 The numbers are:
 
 <table>
