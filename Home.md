@@ -28,9 +28,9 @@ The numbers are:
 <tr><td>17.63</td><td>5.28</td><tr>
 </table>
 
-The raw score is number of keystrokes needed compute the transformed numbers including all setup and editing keys.  For example, each arrow key press counts.
+The raw score is the number of keystrokes needed compute the transformed numbers including all keystrokes used for setup and editing.  For example, each arrow key-press counts as a keystroke.  Each time you hit a modifier key (such as Shift, 2nd, or Alpha) also counts as a keystroke.
 
-Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it get a better store.
+Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it get a better score.
 
 The raw score is modified by somewhat subjective measures for the final score.
 
