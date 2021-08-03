@@ -28,7 +28,7 @@ The numbers are:
 <tr><td>17.63</td><td>5.28</td><tr>
 </table>
 
-The raw score is number of keystrokes needed compute the transformed numbers including all setup.
+The raw score is number of keystrokes needed compute the transformed numbers including all setup and editing keys.  For example, each arrow key press counts.
 
 <table>
 <tr><th>Calculator</th><th>Raw Score</th><th>Good</th><th>Bad</th>
