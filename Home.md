@@ -39,5 +39,5 @@ So again, a lower score means the calculator makes you faster.
 <table>
 <tr><th>Calculator</th><th>Raw Score</th>
 <tr><td>Casio fx-115ES Plus 2nd</d><td>124</td>
-<tr><td><a href="https://github.com/jhallen/calculator/wiki/TI-59">TI-59</a></ts><td>157</td>
+<tr><td><a href="TI-59">TI-59</a></ts><td>157</td>
 </table>
