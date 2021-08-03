@@ -59,7 +59,7 @@ This calculator has support for exact value arithmetic, including fractions, pri
 
 This calculator supports complex numbers, and numeric integration and differentiation.
 
-This calculator has many functions, but none are buried in menus.  They are all on the keys.
+This calculator has many functions, but very few are buried in menus.  They are all on the keys.  Notable exceptions include constants and conversions.
 
 ### Things I don't like
 
