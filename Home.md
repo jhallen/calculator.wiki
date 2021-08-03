@@ -30,11 +30,11 @@ The numbers are:
 
 The raw score is the number of keystrokes needed compute the transformed numbers including all keystrokes used for setup and editing.  For example, each arrow key-press counts as a keystroke.  Each time you hit a modifier key (such as Shift, 2nd, or Alpha) also counts as a keystroke.
 
-Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it get a better score.
+Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it gets a better score.
 
-The raw score is modified by somewhat subjective measures for the final score.
+The raw score is then modified by somewhat subjective measures for the final score.
 
-So again, a lower score means the calculator makes you faster.
+So again, a lower score means the calculator is better and makes you faster.
 
 <table>
 <tr><th>Calculator</th><th>Raw Score</th>
