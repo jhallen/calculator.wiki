@@ -38,6 +38,6 @@ So again, a lower score means the calculator is better and makes you faster.
 
 <table>
 <tr><th>Calculator</th><th>Raw Score</th>
-<tr><td><a href="">Casio-fx-115ES-PLUS2</a></d><td>122</td>
+<tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="TI-59">TI-59</a></ts><td>139</td>
 </table>
