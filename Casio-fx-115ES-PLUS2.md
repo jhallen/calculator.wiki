@@ -59,6 +59,8 @@ This calculator has support for exact value arithmetic, including fractions, pri
 
 This calculator supports complex numbers, and numeric integration and differentiation.
 
+This calculator has many functions, but none are buried in menus.  They are all on the keys.
+
 ### Things I don't like
 
 In the benchmark, there is no way to get the original program line back to edit once you have hit Calc (but you can "replay" if you just hit = instead, so I don't understand why they are different).
