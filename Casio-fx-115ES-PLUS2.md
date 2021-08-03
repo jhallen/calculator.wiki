@@ -45,7 +45,7 @@ Total is 122 keystrokes.
 
 ## Comments
 
-This non-programmable calculator retains features from Casio's past formula programmables.  It has Casio's display operator (usually a triangle symbol, but in this calculators it's a colon) which allows multi formulas per line.  The Calc button takes the program you entered into the input buffer and automatically queries for variables which are used before assigned.  If you instead hit "=", it executes the formulas, but does not query for variables.
+This non-programmable calculator retains some features from Casio's past formula programmables.  It has Casio's display operator (usually a triangle symbol, but in this calculators it's a colon) which allows multi formulas per line.  The Calc button takes the program you entered into the input buffer and automatically queries for variables which are used before they have been assigned.  If you instead hit "=", it executes the formulas, but does not query for variables.
 
 ### Things I like
 
@@ -53,14 +53,18 @@ Although this is a cheap plastic calculator, I like the white plastic.  It makes
 
 This calculator has Casio's textbook entry and display methods.  These are a real enhancement over the traditional RPN, Algebraic and FORTRAN entry methods.
 
-This calculator has fractions, prime factorization, GCD, LCM, and recurring decimal entry and display.
+This calculator has fractions, prime factorization, GCD, LCM, and recurring decimal entry and display.  It also has exact values for many trigonometric arguments, such as sin(15).
+
+This calculator supports complex numbers, and numeric integration and differentiation.
 
 ### Things I don't like
 
-In the benchmark, there is no way to get the original line back to edit once you have hit Calc.
+In the benchmark, there is no way to get the original program line back to edit once you have hit Calc (but you can "replay" if you just hit = instead).
+
+There is no formula memory.
 
 Line history is lost when the power is shut off.
 
 Built-in constants are numbered, so you have to refer to a reference card.
 
-Built-in conversions are numbered, so you have to refer to a reference card.  The conversions are limited- you can not convert from one length unit to any of length unit.
+Built-in conversions are numbered, so you have to refer to a reference card.  The conversions are limited- you can not convert between arbitrary length units, only a few are supported.
