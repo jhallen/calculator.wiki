@@ -64,6 +64,8 @@ Labels (for Goto) are now alphanumeric (instead of single digit as on fx-4000p).
 
 This calculator supports fractions and has built-in numeric integration.
 
+The DEL key now works as a backspace key when the cursor is at the end of a line.
+
 ## Things I don't like
 
 The metal is now painted black.  This is less elegant, but also makes it difficult to read the dark key labels.
