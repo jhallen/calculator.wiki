@@ -86,3 +86,5 @@ There are only 10 labels per program, 0 - 9.  Variables are single letters only.
 Base-n is a mode, so hexadecimal is not first class (so for example, there is no hexadecimal floating point).
 
 Sexagesimal degree symbol is required at the end of numbers, not just between them.  Why?
+
+Wish it had complex numbers.
