@@ -60,7 +60,7 @@ If..Else..Endif has been added (the syntax is test-expression => if-statements ~
 
 Pause command has been added, for intentional delays.
 
-Labels (for Goto) are now alphanumeric (instead of single digit as on fx-4000p).  Likewise, the Prog command is used for calling programs as subroutines.  Now the full alphanumeric filename must be specified after Prog.
+Labels (for Goto) are now alphanumeric (instead of single digit as on fx-4000p).  Likewise, the Prog command, which is used for calling programs as subroutines, now required the full alphanumeric filename.
 
 This calculator supports fractions and has built-in numeric integration.
 
@@ -75,3 +75,5 @@ ISZ and DSZ have been removed.
 The syntax for assigning variables has changed.  The old way was "expr -> variable".  The new way is "variable = expr".  Future calculators go back to the old way.
 
 There are too many keys as it is on this calculator, but Casio felt the need to include redundant STO (store) and RCL (recall) keys as a second way to access variables.
+
+The calculator stores 1103 program steps, but there are still no ports.
