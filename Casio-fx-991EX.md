@@ -1,0 +1,85 @@
+# Casio fx-991EX "Classwiz"
+
+[Casio's sales page for fx-991EX](https://edu.casio.com/products/cwiz/fx991ex/index.php)
+
+This seems like an upgrade to the Casio fx-115ES PLUS2.
+
+## Setup
+
+~~~~
+Alpha A
+X^2
++
+Alpha A
+-
+ln
+Alpha B
+
+Alpha :
+
+ln
+Alpha B
+X^2
+
+CALC
+~~~~
+
+Setup is 17 keystrokes.
+
+## Execute
+
+~~~~
+3 . 1 2 =
+down arrow 2 . 5 6 =
+=
+  11.914 (first answer)
+=
+  1.880 (second answer)
+= (loop)
+~~~~
+
+Execution requires four keystrokes if only the first number has to be entered, or five keystrokes if both have to change or only the second has to change, plus the keystrokes needed to enter the numbers.  It is complicated like this because you use arrow keys to select which variable to modify, plus you must hit = after changing the number, and then a final = when you are done and want to evaluate the formulae.
+
+Execution requires 113 keystrokes.
+
+Total is 126 keystrokes.
+
+## Comments
+
+This non-programmable calculator retains some features from Casio's past programmables.  Of course, like most Casios since the fx-4000p, the input buffer is a really a single line program.  This calculator retains Casio's display separator (the symbol is usually a triangle, but in this calculator it's a colon) which allows you to have multiple formulas per line, with pauses for viewing.  The Calc button takes the program you entered and automatically queries for variables which are used before they have been assigned.  If you instead hit "=", it evaluates the formulas, but without the automatic prompting.
+
+### Things I like
+
+This one has a higher resolution display than the fx-115ES PLUS2.  This allows the main menu to use icons as well as text.
+
+Like the fx-115ES PLUS2, it has a table generator application.  But it has been enhanced for the fx-991EX: once the table is generated, you can edit cells of the left-most column (which is the independent variable).
+
+The fx-991EX has a spreadsheet application.
+
+"Calc" has very nice automatic prompting.  It prompts with both the variable names and previous values.  When results are displayed, it shows the formula that generated them.
+
+This calculator has Casio's textbook entry and display methods.  These are a real enhancement over the traditional RPN, Algebraic and FORTRAN entry methods.
+
+This calculator has support for exact value arithmetic, including fractions and prime factorization.  It also has exact values for many trigonometric arguments, such as sin(15).
+
+This calculator supports complex numbers, and numeric integration, differentiation and a solver.
+
+This calculator has many functions, but very few are buried in menus.  They are all on the keys.  Notable exceptions include constants and conversions.
+
+There is now a menu for built-in constants: they are labeled with their common symbol, but still lack descriptive text or units.
+
+There is now a menu for built-in conversions, but the conversions are limited- for example you can not convert between arbitrary length units, only between a small subset of them.
+
+### Things I don't like
+
+The black plastic makes it difficult to read the dark red and blue key labels.  The back is now curved so often the calculator rocks around when pressing buttons (the feet are not long enough).
+
+The GCM, LCM and repeating decimal features have been removed (vs. fx-115ES PLUS2).
+
+There is no formula memory.
+
+Line history is lost when the power is shut off.
+
+There built-in constants are only labeled with their common symbol, and lack descriptive text or units.
+
+The built-in conversions are limited- for example you can not convert between arbitrary length units, only between a small subset of them.
