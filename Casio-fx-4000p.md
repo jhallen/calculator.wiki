@@ -61,8 +61,6 @@ The (un-shifted) ANS key is an effective way to insert the previous result into 
 
 The 10 separate program memories were simple and effective, especially vs. previous HP and TI calculators where all programs shared the same memory.
 
-Has simple set of programming keys, effective for one-line programs.
-
 Can display alphanumeric prompts, like HP-41C:
 * "Enter value":?->A
 
@@ -72,9 +70,7 @@ There is no easy way to allow the user to keep current variable's value when req
 
 * "Change value"?A
 
-Line buffer can hold a running program, and you can hit left arrow to "replay" it (re-edit it) after the program completes.  But if you must hit AC to break from within a loop, the line is lost.  There is no way to transfer the line buffer into a program memory.
-
-One line programs can get confusing to edit, multiple lines would be better (and later models have this).
+Line buffer can hold a running program, and you can hit left arrow to "replay" it (re-edit it) after the program completes.  But if you must hit AC to break an infinite loop, the line is lost.  There is no way to transfer the line buffer into a program memory.
 
 There is no insert mode, INS inserts a space.  There is no backspace, DEL only deletes.  Later models fix this.
 
@@ -88,5 +84,4 @@ Sexagesimal degree symbol is required at the end of numbers, not just between th
 
 Wish it had complex numbers.
 
-Lack of any ports prevented fx-4000p from becoming one of the great calculators, like fx-602p or HP-41c.
-
+Lack of any external ports prevented fx-4000p from becoming one of the great calculators, like fx-602p or HP-41c.
