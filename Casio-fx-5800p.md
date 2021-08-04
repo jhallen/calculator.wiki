@@ -1,4 +1,6 @@
 
+[Casio's sales page for fx-5800p](https://www.casio.com/sg/scientific-calculators/product.FX-5800P/)
+
 ## Setup
 ~~~~
 Alpha A
@@ -29,3 +31,26 @@ EXE
   1.88
 EXE
 ~~~~
+
+Execution requires four keystrokes if only the first number has to be entered, or five keystrokes if both have to change or only the second has to change, plus the keystrokes needed to enter the numbers.  It is complicated like this because you use arrow keys to select which variable to modify, plus you must hit = after changing the number, and then a final = when you are done and want to evaluate the formulae.
+
+Execution requires 113 keystrokes.
+
+Total is 126 keystrokes.
+
+## Comments
+
+fx-5800p is currently Casio's most powerful non-graphing programmable calculator.  It is getting a good benchmark score because, like the fx-115ES PLUS2 and fx-991EX it has the formula evaluating CALC button.
+
+## Things I don't like
+
+The programming statements are buried in a menu.  For example, to insert "While" you hit Function, 3, Down, Down, Down, 5.
+
+Repeatedly hitting Exit should bring you back to "Comp" mode, but it brings you only back to the top level screen of the current application.  You have to hit Mode 1 (Comp) to get back to the normal screen.
+
+fx-5800p has a table generator like the fx-115ES PLUS2: you can not edit cells of the independent variable column.
+
+Few programming keys are available in the normal "Comp" mode.  Only -> (save to variable) is available in the programming menu from Comp mode.  It's annoying that this fundamental operation is buried in a menu.  The calculator does provides interactive STO and RCL keys for setting and getting variables, but this doesn't fit well with Casio's line editor paradigm.  The prompt command '?' is not available in Comp mode.
+
+The case is cheap plastic and has a flimsy hinged door.  It's difficult to see the dark red labels on the black plastic background.
+
