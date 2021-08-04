@@ -70,7 +70,7 @@ The DEL key now works as a backspace key when the cursor is at the end of a line
 
 ## Things I don't like
 
-The metal is now painted black.  This is less elegant, but also makes it difficult to read the dark key labels.
+The metal is now painted black.  This is less elegant, but also makes it difficult to read the dark key labels.  Also the metal is coating with some kind of plastic-film which does not age well.
 
 Some common things have been moved to shifted keys, including : and X^2.
 
