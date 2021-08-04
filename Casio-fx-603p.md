@@ -1,24 +1,26 @@
 
 [FX-603p on Wikipedia](https://en.wikipedia.org/wiki/Casio_FX-603P)
 
+[fx-603p Manual](https://www.manualslib.com/manual/776976/Casio-Fx-603p.html)
+
 ## Setup
 
 ~~~~
-Mode Wrt
+Mode Wrt    Write mode
 
-P0
+P0          Write to program P0
 
-LBL 1
+LBL 1       Label for loop
 
-MR 0 1
+MR 0 1      Enter first number
 HLT
 Min 0 1
 
-MR 0 2
+MR 0 2      Enter second number
 HLT
 Min 0 2
 
-MR 0 1
+MR 0 1      First equation
 Shift X^2
 +
 MR 0 1
@@ -28,16 +30,16 @@ ln
 =
 HLT
 
-MR 0 2
+MR 0 2      Second equation
 Shift X^2
 ln
 HLT
 
-GOTO 1
+GOTO 1      Loop
 
-Mode Run
+Mode Run    Exit program mode
 
-P0
+P0          Execute P0
 ~~~~
 
 Setup requires 47 keystrokes.
