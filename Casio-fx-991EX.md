@@ -60,9 +60,9 @@ The fx-991EX has a spreadsheet application.
 
 This calculator has Casio's textbook entry and display methods.  These are a real enhancement over the traditional RPN, Algebraic and FORTRAN entry methods.
 
-This calculator has support for exact value arithmetic, including fractions and prime factorization.  It also has exact values for many trigonometric arguments, such as sin(15).
+This calculator has support for exact value arithmetic, including fractions and prime factorization.  But the GCM, LCM and repeating decimal features have been removed (vs. fx-115ES PLUS2).  It also has exact values for many trigonometric arguments, such as sin(15).
 
-This calculator supports complex numbers, and numeric integration, differentiation and a solver.
+This calculator supports complex numbers, numeric integration, differentiation and a solver.
 
 This calculator has many functions, but very few are buried in menus.  They are all on the keys.  Notable exceptions include constants and conversions.
 
