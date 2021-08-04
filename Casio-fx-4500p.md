@@ -46,41 +46,32 @@ Total is 126 keystrokes.
 
 ## Comments
 
-I think this is the first calculator that includes an input line buffer, no doubt inspired by their previous BASIC pocket computers.  You enter a mathematical expression into the buffer, edit it, then hit EXE- "execute" to evaluate it.  Formula were entered in FORTRAN notation instead of RPN or Algebraic, just like a real computer.  In fact, the input buffer holds a one-line program which can be composed of multiple statements and expressions- it's a pocket sized REPL.
+This programmable calculator has a "1.5 line" display, meaning that is has one dot-matrix alphanumeric line (for the line input edit buffer and alphanumeric prompts) and one seven segment line (for the numeric result).
 
-This was my go-to calculator in college and was widely available since Radio Shack sold it as the EC-4020.
+It has automatic input with prompting for variables.  By default all variables which are read before written to are so prompted for the user to change their value, but if you include the "Fixm" command then you can select specific variables for input by surrounding them with brackets, like {A}.  This is a little weird compared with explicit input, but it sure makes the benchmark program short.
 
-## Things I like
+Automatic input only works for code executed out of program or formula memory.  Code executed directly out of the edit buffer works the old way: no automatic input prompting (and the user input operator '?' is missing, so there is no way to request user input directly from the edit buffer).  
 
-Elegant design IMHO (as are most calculators from the mid 80s), very clean keyboard, metal plate and back.  Has real power switch and knob for contrast.
+There is a single line quick formula memory.  You press IN to transfer the edit buffer to the formula memory.  You press OUT to transfer it back to the edit buffer for modification.  Hit CALC to execute the formula memory.
 
-Program is a line instead of vertical listing (as in the HP and TI classics).  This is more natural for a one line horizontal alphanumeric display.
+The fx-4500p has named files for longer programs.  You repeatedly hit the FILE button to step through the existing programs.  Once you see the program you want, hit EXE to run it.  Programs can now span multiple lines, and the calculator includes up and down arrow keys to scroll through them.  Editing is little weird though- after changing any line, you must hit EXE to save that line to the file.  If you forget to hit EXE (for example by hitting up arrow), that line's edits are lost.
 
-The (un-shifted) ANS key is an effective way to insert the previous result into the next expression.  This became the standard for future Casio calculators.
+If..Else..Endif has been added (the syntax is test-expression => if-statements ~=> else-statements End-Triangle.  But there are quirks: ~=> (Else) must be preceded by :, Display-triangle or beginning of line.
 
-The 10 separate program memories were simple and effective, especially vs. previous HP and TI calculators where all programs shared the same memory.
+Pause command has been added, for intentional delays.
 
-Can display alphanumeric prompts, like HP-41C:
-* "Enter value":?->A
+Labels (for Goto) are now alphanumeric (instead of single digit as on fx-4000p).  Likewise, the Prog command is used for calling programs as subroutines.  Now the full alphanumeric filename must be specified after Prog.
+
+This calculator supports fractions and has built-in numeric integration.
 
 ## Things I don't like
 
-There is no easy way to allow the user to keep current variable's value when requesting input.  The HP and TI classics could do this with their R/S key.  This was fixed in various ways in future Casios.  The fx-4500p switched to automatic prompting.  The fx-5800p allowed you to offer to keep the current value with this syntax:
+The metal is now painted black.  This is less elegant, but also makes it difficult to read the dark key labels.
 
-* "Change value"?A
+Some common things have been moved to shifted keys, including : and X^2.
 
-Line buffer can hold a running program, and you can hit left arrow to "replay" it (re-edit it) after the program completes.  But if you must hit AC to break an infinite loop, the line is lost.  There is no way to transfer the line buffer into a program memory.
+ISZ and DSZ have been removed.
 
-There is no insert mode, INS inserts a space.  There is no backspace, DEL only deletes.  Later models fix this.
+The syntax for assigning variables has changed.  The old way was "expr -> variable".  The new way is "variable = expr".  Future calculators go back to the old way.
 
-There are only 10 labels per program, 0 - 9.  Variables are single letters only.
-
-It supports subroutines (call separate programs with Prog statement), but there is no Return statement.  Return occurs only when you hit the end of a program.
-
-Base-n is a mode, so hexadecimal is not first class (so for example, there is no hexadecimal floating point).
-
-Sexagesimal degree symbol is required at the end of numbers, not just between them.  Why?
-
-Wish it had complex numbers.
-
-Lack of any external ports prevented fx-4000p from becoming one of the great calculators, like fx-602p or HP-41c.
+There are too many keys as it is on this calculator, but Casio felt the need to include redundant STO (store) and RCL (recall) keys as a second way to access variables.
