@@ -46,7 +46,7 @@ It is getting a good benchmark score because, like the fx-115ES PLUS2 and fx-991
 
 It has 28K of memory, a 4x16 LCD display and a port for transferring data to/from other calculators or a PC.
 
-The programming syntax on this calculator is more like the fx-4000p and unlike the fx-4500p: it has the -> assignment operator.  However the input operator '?' has been enhanced.  Now you can optional have it offer the user to retain the old value of a variable, and the : separator is no longer needed between the prompt and the '?':
+The programming syntax on this calculator is more like the fx-4000p and unlike the fx-4500p: it has the -> assignment operator and dispenses with the automatic prompting.  However the input operator '?' has been enhanced.  Now you can optionally have it offer the user to retain the old value of a variable, and the : separator is no longer needed between the prompt and the '?':
 
     "Prompt"?->A       Prompt for input, do not offer old value of A
 
