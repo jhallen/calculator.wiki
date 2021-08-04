@@ -1,3 +1,8 @@
+
+[Wikipedia page for HP-41c](https://en.wikipedia.org/wiki/HP-41C)
+
+[HP-41c Manual](http://www.decadecounter.com/vta/pdf/HP%2041C%20Operating%20Manual.pdf)
+
 ## Setup
 
 ~~~~
