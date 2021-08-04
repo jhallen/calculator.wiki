@@ -76,6 +76,6 @@ ISZ and DSZ have been removed.
 
 The syntax for assigning variables has changed.  The old way was "expr -> variable".  The new way is "variable = expr".  Future calculators go back to the old way.
 
-There are too many keys as it is on this calculator, but Casio felt the need to include redundant STO (store) and RCL (recall) keys as a second way to access variables.
+There are too many keys as it is on this calculator, but Casio felt the need to include redundant STO (store), RCL (recall) and M+ keys as a second way to access variables.
 
 The calculator stores 1103 program steps, but there are still no ports.
