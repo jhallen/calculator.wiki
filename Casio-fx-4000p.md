@@ -57,7 +57,9 @@ Elegant design IMHO (as are most calculators from the mid 80s), very clean keybo
 
 Program is a line instead of vertical listing (as in the HP and TI classics).  This is more natural for a one line horizontal alphanumeric display.
 
-The (un-shifted) ANS key is an effective way to insert the previous result into the next expression.
+The (un-shifted) ANS key is an effective way to insert the previous result into the next expression.  This became the standard for future Casio calculators.
+
+The 10 separate program memories were simple and effective, especially vs. previous HP and TI calculators where all programs shared the same memory.
 
 Has simple set of programming keys, effective for one-line programs:
 
@@ -73,9 +75,11 @@ Has simple set of programming keys, effective for one-line programs:
 Can display alphanumeric prompts, like HP-41C:
 * "Enter value":?->A
 
-### Things I don't like
+## Things I don't like
 
-There is no easy way to allow the user to keep current variable's value when requesting input.  The HP and TI classics could do this with their R/S key.
+There is no easy way to allow the user to keep current variable's value when requesting input.  The HP and TI classics could do this with their R/S key.  This was fixed in various ways in future Casios.  The fx-4500p switched to automatic prompting.  The fx-5800p allowed you to offer to keep the current value with this syntax:
+
+* "Change value"?A
 
 Line buffer can hold a running program, and you can hit left arrow to "replay" it (re-edit it) after the program completes.  But if you must hit AC to break from within a loop, the line is lost.  There is no way to transfer the line buffer into a program memory.
 
