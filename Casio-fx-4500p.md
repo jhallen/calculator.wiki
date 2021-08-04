@@ -5,24 +5,25 @@
 ## Setup
 
 ~~~~
-Shift ? -> Alpha A :
-Shift ? -> Alpha B :
-
 Alpha A
-X^2
+Shift X^2
 +
 Alpha A
 -
 ln
 Alpha B
-Shift &#9698;
+
+2ndF Triangle
+
 ln
 Alpha B
-X^2
-EXE
+Shift X^2
+
+Shift IN
+CALC
 ~~~~
 
-Setup is 29 keystrokes.
+Setup is 21 keystrokes.
 
 ## Execute
 
@@ -31,17 +32,17 @@ Setup is 29 keystrokes.
 EXE
 2 . 5 6
 EXE
-  Show first answer
+  11.914 (first answer)
 EXE
-  Show second answer
+  1.88 (second answer)
 EXE (loop)
 ~~~~
 
-Execution requires four keystrokes per number pair, plus the keystrokes needed to enter the numbers.  Unfortunately, the previous variable values are not shown and can not be retained: you must enter all of the numbers.
+Execution requires four keystrokes per number pair, plus the keystrokes needed to enter the numbers.  Only numbers that have changed between rows have to be entered.
 
-Execution requires 147 keystrokes.
+Execution requires 105 keystrokes.
 
-Total is 176 keystrokes.
+Total is 126 keystrokes.
 
 ## Comments
 
