@@ -87,3 +87,6 @@ Base-n is a mode, so hexadecimal is not first class (so for example, there is no
 Sexagesimal degree symbol is required at the end of numbers, not just between them.  Why?
 
 Wish it had complex numbers.
+
+Lack of any ports prevented fx-4000p from becoming one of the great calculators, like fx-602p or HP-41c.
+
