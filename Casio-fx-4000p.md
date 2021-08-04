@@ -61,16 +61,7 @@ The (un-shifted) ANS key is an effective way to insert the previous result into 
 
 The 10 separate program memories were simple and effective, especially vs. previous HP and TI calculators where all programs shared the same memory.
 
-Has simple set of programming keys, effective for one-line programs:
-
-* -> Store into variable on right
-* ? Input
-* : Statement separator
-* &#9698; Statement separator, pauses to display previous value
-* ISZ, DSZ, Goto and Label for loops
-* => For conditionals: skip right side if left side is false.
-* Has Int, Frac and Abs functions
-* Variables can be accessed as an array
+Has simple set of programming keys, effective for one-line programs.
 
 Can display alphanumeric prompts, like HP-41C:
 * "Enter value":?->A
@@ -88,6 +79,8 @@ One line programs can get confusing to edit, multiple lines would be better (and
 There is no insert mode, INS inserts a space.  There is no backspace, DEL only deletes.  Later models fix this.
 
 There are only 10 labels per program, 0 - 9.  Variables are single letters only.
+
+It supports subroutines (call separate programs with Prog statement), but there is no Return statement.  Return occurs only when you hit the end of a program.
 
 Base-n is a mode, so hexadecimal is not first class (so for example, there is no hexadecimal floating point).
 
