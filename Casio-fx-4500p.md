@@ -48,7 +48,7 @@ Total is 126 keystrokes.
 
 This programmable calculator has a "1.5 line" display, meaning that is has one dot-matrix alphanumeric line (for the line input edit buffer and alphanumeric prompts) and one seven segment line (for the numeric result).
 
-It has automatic input with prompting for variables.  By default all variables which are read before written to are so prompted for the user to change their value, but if you include the "Fixm" command then you can select specific variables for input by surrounding them with brackets, like {A}.  This is a little weird compared with explicit input, but it sure makes the benchmark program short.
+It has nice automatic input with prompting for variables.  By default all variables which are read before written to are so prompted with their name and old value for the user to possibly change.  But if you include the "Fixm" command then you can select specific variables for input by surrounding them with brackets, like {A}.  This is a little weird compared with explicit input, but it sure makes the benchmark program short.
 
 Automatic input only works for code executed out of program or formula memory.  Code executed directly out of the edit buffer works the old way: no automatic input prompting (and the user input operator '?' is missing, so there is no way to request user input directly from the edit buffer).  
 
