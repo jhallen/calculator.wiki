@@ -1,19 +1,21 @@
 ## Setup
 
 ~~~~
-PRGM
+Shift GTO . .   Find blank memory to use
 
-Shift LBL Alpha T Alpha
+PRGM            Start recording
 
-RCL 0 1
+Shift LBL 1 1   Enter numeric label
+
+RCL 0 1         Input first number
 R/S
 STO 0 1
 
-RCL 0 2
+RCL 0 2         Input second number
 R/S
 STO 0 2
 
-RCL 0 1
+RCL 0 1         First equation
 Shift X^2
 RCL 0 1
 +
@@ -22,20 +24,19 @@ LN
 -
 R/S
 
-RCL 0 2
+RCL 0 2          Second equation
 Shift X^2
 LN
 R/S
 
-GTO
-Alpha T Alpha
+Shift GTO 1 1    Loop
 
-PRGM
+PRGM             Stop recording
 
-XEQ Alpha T Alpha
+XEQ 1 1          Execute program
 ~~~~
 
-Setup requires 51 keystrokes.
+Setup requires 53 keystrokes.
 
 ## Execution
 
@@ -54,4 +55,8 @@ Execution requires 4 keystrokes per row, plus the keystrokes for the numbers.  O
 
 Execution requires 105 keystrokes.
 
-Total is 156 keystrokes.
+Total is 158 keystrokes.
+
+## Comments
+
+HP-41c is the first with alphanumeric capability, but I'm not using any of it for the benchmark.
