@@ -56,3 +56,5 @@ Few programming keys are available in the normal "Comp" mode.  Only -> (save to 
 
 The case is cheap plastic and has a flimsy hinged door.  It's difficult to see the dark red labels on the black plastic background.
 
+The ANS key is shifted.
+
