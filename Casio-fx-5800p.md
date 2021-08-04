@@ -47,6 +47,7 @@ It is getting a good benchmark score because, like the fx-115ES PLUS2 and fx-991
 ## Things I don't like
 
 The programming statements are buried in a menu.  For example, to insert "While" you hit Function, 3, Down, Down, Down, 5.
+The same is true for many math functions, including numeric integration and differentiation and many others.
 
 Repeatedly hitting Exit should bring you back to "Comp" mode, but it brings you only back to the top level screen of the current application.  You have to hit Mode 1 (Comp) to get back to the normal screen.
 
@@ -58,3 +59,10 @@ The case is cheap plastic and has a flimsy hinged door.  It's difficult to see t
 
 The ANS key is shifted.
 
+There are many built-in formula, and you discover they use an extended character set for their variables (for example, you can have greek letters).  What's annoying about this is that you are not allowed to use these letters as variable names in your own programs.  This is true even though you can load formula into the edit buffer.
+
+There are many built-in constants, but they are labeled with a symbol.  There are no descriptions or units shown along with them.
+
+This calculator is missing some features available on other recent Casio calculators:
+* No GCM, LCM, FACTOR
+* No repeating decimal
