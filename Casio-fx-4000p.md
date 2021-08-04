@@ -75,6 +75,8 @@ Can display alphanumeric prompts, like HP-41C:
 
 ### Things I don't like
 
+There is no easy way to allow the user to keep current variable's value when requesting input.  The HP and TI classics could do this with their R/S key.
+
 Line buffer can hold a running program, and you can hit left arrow to "replay" it (re-edit it) after the program completes.  But if you must hit AC to break from within a loop, the line is lost.  There is no way to transfer the line buffer into a program memory.
 
 One line programs can get confusing to edit, multiple lines would be better (and later models have this).
