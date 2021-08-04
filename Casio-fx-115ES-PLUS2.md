@@ -63,8 +63,6 @@ This calculator has many functions, but very few are buried in menus.  They are 
 
 ### Things I don't like
 
-In the benchmark, there is no way to get the original program line back to edit once you have hit Calc (but you can "replay" if you just hit = instead, so I don't understand why they are different).
-
 There is no formula memory.
 
 Line history is lost when the power is shut off.
@@ -72,3 +70,5 @@ Line history is lost when the power is shut off.
 Built-in constants are numbered, so you have to refer to a reference card.
 
 Built-in conversions are numbered, so you have to refer to a reference card.  The conversions are limited- for example you can not convert between arbitrary length units, only a small subset is supported.
+
+There is a table generator application (which generates a table from a formula from a simple sequence), but there is no way to edit the table once it has been generated.
