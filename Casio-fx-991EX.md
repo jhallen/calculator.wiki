@@ -66,9 +66,9 @@ This calculator supports complex numbers, and numeric integration, differentiati
 
 This calculator has many functions, but very few are buried in menus.  They are all on the keys.  Notable exceptions include constants and conversions.
 
-There is now a menu for built-in constants: they are labeled with their common symbol, but still lack descriptive text or units.
+There is now a menu for built-in constants (vs. numbered constants in the fx-115ES PLUS2): they are labeled with their common symbol, but still lack descriptive text or units.
 
-There is now a menu for built-in conversions, but the conversions are limited- for example you can not convert between arbitrary length units, only between a small subset of them.
+There is now a menu for built-in conversions (vs. numbered constants in the fx-115ES PLUS2), but the conversions are limited- for example you can not convert between arbitrary length units, only between a small subset of them.
 
 ### Things I don't like
 
