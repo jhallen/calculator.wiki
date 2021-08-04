@@ -80,6 +80,6 @@ There is no formula memory.
 
 Line history is lost when the power is shut off.
 
-There built-in constants are only labeled with their common symbol, and lack descriptive text or units.
+The built-in constants are only labeled with their common symbol, and lack descriptive text or units.
 
 The built-in conversions are limited- for example you can not convert between arbitrary length units, only between a small subset of them.
