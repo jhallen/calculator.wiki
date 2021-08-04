@@ -54,9 +54,11 @@ Automatic input only works for code executed out of program or formula memory.  
 
 There is a single line quick formula memory.  You press IN to transfer the edit buffer to the formula memory.  You press OUT to transfer it back to the edit buffer for modification.  Hit CALC to execute the formula memory.
 
-The fx-4500p has named files for longer programs.  You repeatedly hit the FILE button to step through the existing programs.  Once you see the program you want, hit EXE to run it.  Programs can now span multiple lines, and the calculator includes up and down arrow keys to scroll through them.  Editing is little weird though- after changing any line, you must hit EXE to save that line to the file.  If you forget to hit EXE (for example by hitting up arrow), that line's edits are lost.
+The fx-4500p has named files for longer programs.  You repeatedly hit the FILE button to step through the existing programs.  Once you see the program you want, hit EXE to run it.
 
-If..Else..Endif has been added (the syntax is test-expression => if-statements ~=> else-statements End-Triangle.  But there are quirks: ~=> (Else) must be preceded by :, Display-triangle or beginning of line.
+Programs can now span multiple lines, and the calculator includes up and down arrow keys to scroll through them.  Editing is little weird though- after changing any line, you must hit EXE to save that line to the file.  If you forget to hit EXE (for example by hitting up arrow), that line's edits are lost.
+
+If..Else..Endif construct has been added (the syntax is test-expression => if-statements ~=> else-statements End-Triangle.  But there are quirks: ~=> (Else) must be preceded by :, Display-triangle or beginning of line.
 
 Pause command has been added, for intentional delays.
 
@@ -64,7 +66,7 @@ Labels (for Goto) are now alphanumeric (instead of single digit as on fx-4000p).
 
 This calculator supports fractions and has built-in numeric integration.
 
-The DEL key now works as a backspace key when the cursor is at the end of a line.
+The DEL key now works as a backspace key when the cursor is at the end of a line (Yay!).
 
 ## Things I don't like
 
