@@ -66,3 +66,4 @@ There are many built-in constants, but they are labeled with a symbol.  There ar
 This calculator is missing some features available on other recent Casio calculators:
 * No GCM, LCM, FACTOR
 * No repeating decimal
+* No unit conversions
