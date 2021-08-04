@@ -67,7 +67,9 @@ The case is cheap plastic and has a flimsy hinged door.  It's difficult to see t
 
 The ANS key is shifted.
 
-There are many built-in formula, and you discover they use an extended character set for their variables (for example, you can have greek letters).  What's annoying about this is that you are not allowed to use these letters as variable names in your own programs.  This is true even though you can load formula into the edit buffer.
+There are many built-in formula, and you discover they use an extended character set for their variables (for example, you can have Greek letters).  What's annoying about this is that you are not allowed to use these letters as variables in your own programs.  This is true even though you can load formula into the edit buffer.
+
+Actually you are allowed to use extended characters for variables in user defined formulas.  It's odd that formulas and programs are different.  You have to choose the program type when you create a new program.  In formula mode, there are few programmable features available.
 
 There are many built-in constants, but they are labeled with a symbol.  There are no descriptions or units shown along with them.
 
@@ -75,3 +77,5 @@ This calculator is missing some features available on other recent Casio calcula
 * No GCM, LCM, FACTOR
 * No repeating decimal
 * No unit conversions
+
+For a calculator with 28K of memory, it's annoying that there are still only 26 variables.  The variable Z can be used as an array (as in Z[34]), and you can dimension this one variable to a large size.  There are no string variables.
