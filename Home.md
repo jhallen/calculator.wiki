@@ -40,6 +40,7 @@ So again, a lower score means the calculator is better and makes you faster.
 <tr><th>Calculator</th><th>Raw Score</th>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
+<tr><td><a href="Casio-fx-4500P">Casio fx-4500p</a></ts><td>126</td>
 <tr><td><a href="TI-59">TI-59</a></ts><td>139</td>
 <tr><td><a href="Casio-fx-4000p">Casio fx-4000p / Radio Shack EC-4020</a></ts><td>176</td>
 <tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>0</td>
