@@ -40,7 +40,9 @@ Total is 126 keystrokes.
 
 ## Comments
 
-fx-5800p is currently Casio's most powerful non-graphing programmable calculator.  It is getting a good benchmark score because, like the fx-115ES PLUS2 and fx-991EX it has the formula evaluating CALC button.
+fx-5800p is currently Casio's most powerful non-graphing programmable calculator.  Annoyingly, they don't see it in the USA- I had to import mine from South Korea.
+
+It is getting a good benchmark score because, like the fx-115ES PLUS2 and fx-991EX it has the formula evaluating CALC button.
 
 ## Things I don't like
 
