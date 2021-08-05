@@ -1,42 +1,44 @@
 
 [HP-15C Wikipedia page](https://en.wikipedia.org/wiki/HP-15C)
 
+[HP-15C Manual](http://pocketcomputerworld.free.fr/Manuals/HP-15C.pdf)
+
 ## Setup
 
 ~~~~
-g p/r     Enter programming mode
+g P/R     Enter programming mode
 
-f prgm    Clear program area
+f PRGM    Clear program area
 
-f lbl a   Label for loop
+f LBL A   Label for program
 
-rcl 1     Input first number
-r/s
-sto 1
+RCL 1     Input first number
+R/S
+STO 1
 
-rcl 2     Input second number
-r/s
-sto 2
+RCL 2     Input second number
+R/S
+STO 2
 
-rcl 1     First formula
+RCL 1     First formula
 g x^2
-rcl 1
+RCL 1
 +
-rcl 2
-g ln
+RCL 2
+g LN
 -
-r/s
+R/S
 
-rcl 2     Second formula
+RCL 2     Second formula
 g x^2
-g ln
-r/s
+g LN
+R/S
 
-gto 2     Loop
+GTO 1     Loop
 
-g p/r     Exit programming mode
+g P/R     Exit programming mode
 
-f a       Run program
+f A       Run program
 ~~~~
 
 Setup required 43 steps.
