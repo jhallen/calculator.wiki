@@ -47,13 +47,13 @@ Setup required 43 steps.
 
 ~~~~
 3 . 1 2
-r/s
+R/S
 2 . 5 6
-r/s
+R/S
   -> first answer
-r/s
+R/S
   -> second answer
-r/s
+R/S
   loop
 ~~~~
 
