@@ -7,21 +7,24 @@
 ## Setup
 
 ~~~~
-Shift ? -> Alpha A :
-Shift ? -> Alpha B :
+Shift ? -> Alpha A :    Input first  number
+Shift ? -> Alpha B :    Input second number
 
-Alpha A
+Alpha A         First equation
 X^2
 +
 Alpha A
 -
 ln
 Alpha B
-Shift &#9698;
-ln
+
+Shift Triangle  Separator
+
+ln              Second equation
 Alpha B
 X^2
-EXE
+
+EXE             Execute
 ~~~~
 
 Setup is 29 keystrokes.
@@ -29,10 +32,8 @@ Setup is 29 keystrokes.
 ## Execute
 
 ~~~~
-3 . 1 2
-EXE
-2 . 5 6
-EXE
+3 . 1 2 EXE
+2 . 5 6 EXE
   Show first answer
 EXE
   Show second answer
@@ -70,7 +71,9 @@ There is no easy way to allow the user to keep current variable's value when req
 
 * "Change value"?A
 
-Line buffer can hold a running program, and you can hit left arrow to "replay" it (re-edit it) after the program completes.  But if you must hit AC to break an infinite loop, the line is lost.  There is no way to transfer the line buffer into a program memory.
+Line buffer can hold a running program, and you can hit left arrow to "replay" it (re-edit it) after the program completes.  But if you must hit AC to break an infinite loop, the line is lost.  (Remember that this calculator does not have multi-line "replay" buffer).  
+
+There is no way to transfer a short program from the line buffer into program memory.
 
 There is no insert mode, INS inserts a space.  There is no backspace, DEL only deletes.  Later models fix this.
 
