@@ -1,4 +1,6 @@
 
+[HP-15C Wikipedia page](https://en.wikipedia.org/wiki/HP-15C)
+
 ## Setup
 
 ~~~~
