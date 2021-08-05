@@ -83,5 +83,5 @@ Like the fx-115ES PLUS2, cells from the table generator can not be edited.
 
 I don't like some things about the keyboard layout:
 * EE is way up in the middle
-* ANS is shifter (but often ANS is automatically inserted)
+* ANS is shifted (but often ANS is automatically inserted)
 * Delete (backspace) key should be where the clear key is
