@@ -8,17 +8,17 @@ There is no setup.
 ## Execution
 
 ~~~~
-3 . 1 2
-X-M
+3 . 1 2   First number
+X-M       Save it in memory
 X^2
 +
-RM
+RM        Recall first number
 -
-2 . 5 6
-X-M
+2 . 5 6   Second number
+X-M       Save it in memory
 ln
 =
-RM
+RM        Recall second number
 X^2
 ln
 ~~~~
@@ -44,4 +44,4 @@ It has one non-obvious feature: when you perform a calculation, it remembers the
 =      -> Shows answer of 980
 ~~~~
 
-Compared with the TI-30, the EL-506 does have better editing: the right arrow is a backspace key that works only for the number currently being entered.
+Compared with the TI-30, the EL-506 does have better editing: the right arrow is a backspace key that works for editig the number currently being entered.
