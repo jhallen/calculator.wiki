@@ -50,3 +50,22 @@ Execution requires 3 keystrokes plus the keystrokes for the numbers.  Total for 
 
 Total keystrokes for both equations is 172.
 
+## Comments
+
+This calculator is similar to the Casio fx-115ES (it has natural textbook entry and display), except that its automatic equation evaluation feature does not support multiple equations at once.  Therefor for the benchmark, we evaluate each on its own.
+
+Constants are labeled with their symbols and units! (text would be nice)
+
+Conversions are labeled with their units, but there are a limited number of them (42).
+
+It has prime factorization, GCD, LCM and repeating decimal display, but no repeating decimal entry.
+
+The black background design is not great, the text is hard to read (but not as bad as fx-991ex)
+
+It has a table generator feature, but like the fx-115ES PLUS2 you can not edit table cells.
+
+History is retained when you turn the calculator off, but is not retained when you change modes.
+
+I'm not a fan of the keyboard layout:
+* ANS key is shifted
+* Backspace key is too small and not at the corner
