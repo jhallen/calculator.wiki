@@ -15,7 +15,7 @@ Alpha B
 
 Alpha :     Separator
 
-ln
+ln          Second equation
 Alpha B
 X^2
 
