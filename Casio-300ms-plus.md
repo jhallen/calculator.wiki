@@ -4,7 +4,7 @@
 ## Setup and first execution
 
 ~~~~
-3 . 1 2 Shift STO A  Enter numbers
+3 . 1 2 Shift STO A  Enter first row of numbers
 2 . 5 6 Shift STO B
 
 Alpha A              Enter first equation
@@ -24,7 +24,7 @@ ln
 
 29 keystrokes
 
-## Remaining execution
+## Execution
 
 ~~~~
 1 . 2 8 Shift STO B Uparw Uparw =  Modify B, replay first equation
@@ -37,9 +37,11 @@ etc.
 
 ~~~~
 
-136 keystrokes for remaining.
+It's 9 keystrokes every time a single number changes, or 13 keystrokes if both have to change.
 
-165 total keystrokes.
+152 keystrokes for remaining.
+
+181 total keystrokes.
 
 ## Comments
 
