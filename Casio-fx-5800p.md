@@ -3,19 +3,21 @@
 
 ## Setup
 ~~~~
-Alpha A
+Alpha A          First equation
 X^2
 +
 Alpha A
 -
 ln
 Alpha B
-Shift Triangle
-ln
+
+Shift Triangle   Separator
+
+ln               Second equation
 Alpha B
 X^2
 
-CALC
+CALC             Execute
 ~~~~
 
 17 keystrokes for setup
