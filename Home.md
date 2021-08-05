@@ -59,6 +59,5 @@ So again, a lower score means the calculator is better and makes you faster.
 <tr><td><a href="TI-84">TI-84</a></ts><td>0</td>
 <tr><td><a href="TI-89">TI-89</a></ts><td>0</td>
 <tr><td><a href="TI-nSpire">TI-nSpire</a></ts><td>0</td>
-<tr><td><a href="HP-33s">HP-33s RPN</a></ts><td>0</td>
 <tr><td><a href="HP-Prime">HP Prime</a></ts><td>0</td>
 </table>
