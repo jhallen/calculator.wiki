@@ -1,3 +1,4 @@
+TI-30X Pro "MathPrint" is not available in the US, but it's similar to TI-36X PRO, but with updated industrial design and better display.
 
 [TI-30X Pro Manual](https://education.ti.com/en/guidebook/details/en-GB/4AF74FB5F81C45348BF24C0BFD52ECA7/30xProMP)
 
@@ -56,3 +57,31 @@ Total keystrokes for both is 189.
 
 ## Comments
 
+This is TI's take on the Casio fx-115ES PLUS2.  It has advantages and disadvantages:
+
+The good:
+
+Supports textbook equation entry and display, and has exact results as well as decimal.
+
+It retains history when powered off.
+
+The built-in constants have descriptions, symbols and units!
+
+The built-in unit conversions have descriptions.
+
+Multi-function keys operate differently on this calculator. Instead of a modifier, you just repeatedly hit the key to cycle through the alternatives, which are shown on the screen.
+
+The bad:
+
+No repeating decimal support.
+
+There are many functions available, but many are buried in the "math" menu.
+
+The equation evaluator can not evaluate more than one equation at a time.
+
+Like the fx-115ES PLUS2, cells from the table generator can not be edited.
+
+I don't like some things about the keyboard layout:
+* EE is way up in the middle
+* ANS is shifter (but often ANS is automatically inserted)
+* Delete (backspace) key should be where the clear key is
