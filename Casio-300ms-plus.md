@@ -39,7 +39,7 @@ etc.
 
 It's 9 keystrokes every time a single number changes, or 13 keystrokes if both have to change.
 
-152 keystrokes for remaining.
+152 keystrokes for execution.
 
 181 total keystrokes.
 
