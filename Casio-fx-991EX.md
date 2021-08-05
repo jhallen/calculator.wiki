@@ -7,7 +7,7 @@ This seems like an upgrade to the Casio fx-115ES PLUS2.
 ## Setup
 
 ~~~~
-Alpha A
+Alpha A     First equation
 X^2
 +
 Alpha A
@@ -15,13 +15,13 @@ Alpha A
 ln
 Alpha B
 
-Alpha :
+Alpha :     Separator
 
-ln
+ln          Second equation
 Alpha B
 X^2
 
-CALC
+CALC        Execute
 ~~~~
 
 Setup is 17 keystrokes.
