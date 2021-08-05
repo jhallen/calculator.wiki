@@ -69,3 +69,6 @@ History is retained when you turn the calculator off, but is not retained when y
 I'm not a fan of the keyboard layout:
 * ANS key is shifted
 * Backspace key is too small and not at the corner
+
+The craziest feature of this calculator is that is supports base 5!  (it's the key labeled PEN).  I'm not sure why it has this..
+
