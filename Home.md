@@ -28,16 +28,14 @@ The numbers are:
 <tr><td>17.63</td><td>5.28</td><tr>
 </table>
 
-The raw score is the number of keystrokes needed compute the transformed numbers including all keystrokes used for setup and editing.  For example, each arrow key-press counts as a keystroke.  Each time you hit a modifier key (such as Shift, 2nd, or Alpha) also counts as a keystroke.
+The score is the number of keystrokes needed compute the transformed numbers including all keystrokes used for setup and editing.  For example, each arrow key-press counts as a keystroke.  Each time you hit a modifier key (such as Shift, 2nd, or Alpha) also counts as a keystroke.
 
 Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it gets a better score.
 
-The raw score is then modified by somewhat subjective measures for the final score.
-
-So again, a lower score means the calculator is better and makes you faster.
+A lower score means the calculator is better and makes you faster.
 
 <table>
-<tr><th>Calculator</th><th>Raw Score</th>
+<tr><th>Calculator</th><th>Score</th>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
 <tr><td><a href="Casio-fx-4500P">Casio fx-4500p</a></ts><td>126</td>
