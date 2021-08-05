@@ -5,7 +5,7 @@
 ## Setup
 
 ~~~~
-Alpha A
+Alpha A        First equation
 Shift X^2
 +
 Alpha A
@@ -13,14 +13,14 @@ Alpha A
 ln
 Alpha B
 
-2ndF Triangle
+2ndF Triangle  Separator
 
-ln
+ln             Second equation
 Alpha B
 Shift X^2
 
-Shift IN
-CALC
+Shift IN       Save input buffer in formula memory
+CALC           Evaluate formula
 ~~~~
 
 Setup is 21 keystrokes.
@@ -28,10 +28,8 @@ Setup is 21 keystrokes.
 ## Execute
 
 ~~~~
-3 . 1 2
-EXE
-2 . 5 6
-EXE
+3 . 1 2 EXE
+2 . 5 6 EXE
   11.914 (first answer)
 EXE
   1.88 (second answer)
@@ -50,7 +48,7 @@ This programmable calculator has a "1.5 line" display, meaning that is has one d
 
 It has nice automatic input with prompting for variables.  By default all variables which are read before written to are so prompted with their name and old value for the user to possibly change.  But if you include the "Fixm" command then you can select specific variables for input by surrounding them with brackets, like {A}.  This is a little weird compared with explicit input, but it sure makes the benchmark program short.
 
-Automatic input only works for code executed out of program or formula memory.  Code executed directly out of the edit buffer works the old way: no automatic input prompting (and the user input operator '?' is missing, so there is no way to request user input directly from the edit buffer).  
+Automatic input only works for code executed out of program or formula memory.  Code executed directly out of the edit buffer works the old way: with no automatic input prompting (and the user input operator '?' is missing, so there is no way to request user input directly from the edit buffer).  
 
 There is a single line quick formula memory.  You press IN to transfer the edit buffer to the formula memory.  You press OUT to transfer it back to the edit buffer for modification.  Hit CALC to execute the formula memory.
 
@@ -58,7 +56,7 @@ The fx-4500p has named files for longer programs.  You repeatedly hit the FILE b
 
 Programs can now span multiple lines, and the calculator includes up and down arrow keys to scroll through them.  Editing is little weird though- after changing any line, you must hit EXE to save that line to the file.  If you forget to hit EXE (for example by hitting up arrow), that line's edits are lost.
 
-If..Else..Endif construct has been added (the syntax is test-expression => if-statements ~=> else-statements End-Triangle.  But there are quirks: ~=> (Else) must be preceded by :, Display-triangle or beginning of line.
+If..Else..Endif construct has been added (the syntax is test-expression => if-statements ~=> else-statements End-Triangle).  But there are quirks: ~=> (Else) must be preceded by :, separator-triangle or beginning of line.
 
 Pause command has been added, for intentional delays.
 
@@ -70,13 +68,15 @@ The DEL key now works as a backspace key when the cursor is at the end of a line
 
 ## Things I don't like
 
-The metal is now painted black.  This is less elegant, but also makes it difficult to read the dark key labels.  Also the metal is coating with some kind of plastic-film which does not age well.
+Even though this calculator has up and down arrow keys, it does not have a multi-line "replay" buffer.
+
+The metal is now painted black.  This is less elegant, but also makes it difficult to read the dark key labels.  Also the metal is coated with some kind of plastic-film which does not age well.
 
 Some common things have been moved to shifted keys, including : and X^2.
 
-ISZ and DSZ have been removed.
+ISZ and DSZ commands for looping have been removed.
 
-The syntax for assigning variables has changed.  The old way was "expr -> variable".  The new way is "variable = expr".  Future calculators go back to the old way.
+The syntax for assigning variables has changed.  The old way was "expr -> variable".  The new way is "variable = expr".  Future Casio calculators go back to the old way.
 
 There are too many keys as it is on this calculator, but Casio felt the need to include redundant STO (store), RCL (recall) and M+ keys as a second way to access variables.
 
