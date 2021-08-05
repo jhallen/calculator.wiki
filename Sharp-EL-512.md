@@ -58,4 +58,4 @@ Total is 180 keystrokes.
 
 This is a formula programmable version of the EL-506.  This calculator has no program editing or feedback, you enter the program blind.  The recording occurs as a side effect of normal operations, and this creates problems.  The default input value is 0, and the natural log of 0 is an error.  To work around this, you enter a stray 1 after the [x].
 
-The memory functions are also strange- they are intended to be used as auto-multiplying constants.  This is why are more stray 1s before the memory recall (Kn).
+The memory functions are also strange- they are intended to be used as auto-multiplying constants.  This is why there are more stray 1s before the memory recall (Kn).
