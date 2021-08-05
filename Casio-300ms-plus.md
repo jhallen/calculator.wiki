@@ -16,7 +16,7 @@ X^2
 Alpha A
 -
 ln
-Alpha A
+Alpha B
 =
 ln
 Alpha B
