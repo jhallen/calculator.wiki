@@ -69,4 +69,4 @@ Fx-601p, Fx-602p and Fx-603p where popular programmable calculators in Japan.  T
 
 These calculators are like the TI-59, in that they were algebraic not RPN.  They are different from the fx-4000p and onward, in that there is no input buffer (they use algebraic, not FORTRAN entry).
 
-Program editing is interesting on these calculators: there are no line numbers.  Instead, keys have mnemonic labels that show up on the display, which scrolls horizontally as the program is entered.  In this way, they are similar to the fx-4000p.  Also similar to the fx-4000p, programs each exist in their own memories, labeled P0 - P9.
+Program editing is interesting on these calculators: there are no line numbers.  Instead, keystrokes generate mnemonic labels that show up on the display, which scrolls horizontally as the program is entered.  In this way, they are similar to the fx-4000p.  Also similar to the fx-4000p, programs each exist in their own memories, labeled P0 - P9.
