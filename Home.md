@@ -45,10 +45,10 @@ So again, a lower score means the calculator is better and makes you faster.
 <tr><td><a href="TI-59">TI-59</a></ts><td>139</td>
 <tr><td><a href="HP-33s">HP-33s (RPN mode)</a></ts><td>143</td>
 <tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>144</td>
-<tr><td><a href="HP-35s">HP-35s RPN</a></ts><td>147</td>
+<tr><td><a href="HP-35s">HP-35s (RPN mode)</a></ts><td>148</td>
 <tr><td><a href="HP-15c">HP-15c</a></ts><td>148</td>
+<tr><td><a href="HP-35s">HP-35s (Algebraic mode)</a></ts><td>150</td>
 <tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>152</td>
-<tr><td><a href="HP-35s">HP-35s Algebraic</a></ts><td>152</td>
 <tr><td><a href="HP-41c">HP-41c</a></ts><td>158</td>
 <tr><td><a href="Sharp-EL-W516">Sharp EL-W516</a></ts><td>172</td>
 <tr><td><a href="Casio-fx-4000p">Casio fx-4000p / Radio Shack EC-4020</a></ts><td>176</td>
