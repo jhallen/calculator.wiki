@@ -1,4 +1,6 @@
 
+[Casio's sales page for fx-300MS PLUS](https://www.casio.com/products/calculators/fraction-and-scientific/fx-300msplus)
+
 ## Setup
 
 There is no setup.
