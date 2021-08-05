@@ -27,3 +27,9 @@ X^2
 22 keystrokes per row plus the keystrokes for the numbers.
 
 Total is 363 keystrokes.
+
+## Comments
+
+This calculator is like an fx-4000p but with all programming features removed.  Worse, its method of memory access is from an algebraic calculator even though it's an input buffer FORTRAN calculator.  Thus it is profoundly inefficient at this benchmark.
+
+
