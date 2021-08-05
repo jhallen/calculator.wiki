@@ -72,7 +72,7 @@ Lshift PRGM       Exit programming mode
 XEQ A             Run program
 ~~~~
 
-Setup requires 38 keystrokes.
+RPN setup requires 38 keystrokes.
 
 ## Execution
 
@@ -96,4 +96,8 @@ Total of 143 keystrokes for RPN mode.
 
 ## Comments
 
-This calculator has multi-personality disorder: it has algebraic, RPN and FORTRAN modes.
+This calculator has multiple-personality disorder: it has Algebraic, RPN and FORTRAN modes.  You select between Algebraic and RPN mode as a main setup option.  But the calculator has also has user defined equation memory.  You can scroll through your equations, one per line and hit ENTER to evaluate one of them (this assigns the left-side variable to the right-side expression, which can be useful for chaining equations).  You can alternatively press SOLVE to numerically solve for a chosen unknown.  This is all very nice, but the equations are entered in FORTRAN format: it's very jarring since this is different from the main algebraic or RPN mode.
+
+You can not evaluate several equations in one step, so for the benchmark I used a traditional program.  Programming works as it traditionally does on HP calculators: the program is displayed as a vertical listing with one instruction per line.  The calculator has a dedicated INPUT key which prompts with the variable name and current variable value on the two-line display.
+
+Unfortunately, the calculator has no external ports.  Although it has a lot of memory, programs are likely to be small: there are only 26 letter variables, and 26 program labels.
