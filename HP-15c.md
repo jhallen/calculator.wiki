@@ -53,6 +53,8 @@ r/s
   loop
 ~~~~
 
+Execution requires 4 keystrokes per row, plus the keystrokes for the numbers.  Only numbers which have changes have to be entered.
+
 Execution requires 105 keystrokes.
 
 Total is 148 keystrokes.
