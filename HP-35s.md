@@ -104,10 +104,10 @@ But like the HP-33s, this calculator has multiple-personality disorder: it has A
 
 You can not evaluate several equations in one step, so for the benchmark I used a traditional program.  Programming works as it traditionally does on HP calculators: the program is displayed as a vertical listing with one instruction per line.  The calculator has a dedicated INPUT key which prompts with the variable name and current variable value on the two-line display.
 
-When HP-33s was in algebraic mode, it saves keystrokes in the program similar to other algebraic programmables, such as the TI-59.  But on the HP-35s, you enter formula parts of your program in FORTRAN mode.  It's very odd- the FORTRAN parts are entered as single program lines (the display scrolls to the right).
+When HP-33s was in algebraic mode, it saves keystrokes in the program similar to other algebraic programmables, such as the TI-59.  But on the HP-35s, you enter formula parts of your program in FORTRAN mode.  It's very odd- each FORTRAN expression is entered as a single line (the display scrolls to the right), but these are interspersed with keystroke lines.
 
 Unfortunately, the calculator has no external ports.  Although it has a lot of memory, programs are likely to be small: there are only 26 letter variables, and 26 program labels.
 
 I like that few things are in menus: everything is on keys (though this means there are two shift keys).  There are no built-in constants and only a handful of built-in unit conversions.
 
-HP-35s improves its complex number support, there is now an i key that actually works in algebraic mode.
+HP-35s has improved complex number support vs. the HP-33s: there is now an i key that actually works in algebraic mode.
