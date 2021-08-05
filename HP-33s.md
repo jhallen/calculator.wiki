@@ -1,0 +1,53 @@
+[HP-33s Wikipedia Entry](https://en.wikipedia.org/wiki/HP_33s)
+
+## Setup
+
+~~~~
+Lshift GTO . .    To program top
+
+Lshift PRGM       Enter programming mode
+
+Lshift LBL A      Enter label for program
+
+Lshift INPUT A    Prompt for first number
+
+Lshift INPUT B    Prompt for second number
+
+RCL A             First formula
+X^2
++
+RCL A
+-
+RCL B
+LN
+ENTER
+R/S
+
+RCL B             Second formula
+^2
+LN
+R/S
+
+Lshift GTO A      Loop
+
+Lshift PRGM       Exit programming mode
+
+XEQ A             Run program
+~~~~
+
+Setup requires 39 keystrokes.
+
+## Execution
+
+~~~~
+3 . 1 2
+R/S
+2 . 5 6
+R/S
+  -> Shows first answer
+R/S
+  -> Shows second answer
+R/S
+~~~~
+
+## Comments
