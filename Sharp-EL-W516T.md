@@ -3,10 +3,10 @@
 ## Setup and execute first row
 
 ~~~~
-3 . 1 2 STO A
-2 . 5 6 STO B
+3 . 1 2 STO A    First number
+2 . 5 6 STO B    Second number
 
-Alpha A
+Alpha A          First equation
 X^2
 +
 Alpha A
@@ -15,7 +15,7 @@ ln
 B
 =
 
-ln
+ln               Second equation
 Alpha B
 X^2
 =
@@ -26,13 +26,13 @@ X^2
 ## Execution
 
 ~~~~
-1 . 2 8 STO B
-UP UP =
-UP UP =
+1 . 2 8 STO B    Change number
+UP UP =          Replay first equation
+UP UP =          Replay second equation
 
-.64 STO B
-UP UP =
-UP UP =
+.64 STO B        Change number
+UP UP =          Replay first equation
+UP UP =          Replay second equation
 
 etc.
 ~~~~
