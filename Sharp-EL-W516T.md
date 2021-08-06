@@ -1,58 +1,50 @@
 [Sharp's sales page for EL-W516T](https://www.sharpcalculators.com/products/EL-W516TBSL-Advanced-Scientific-Calculator-with-WriteView%E2%84%A2-4-Line-Display-&-Solar-Power-p79922506)
 
-## Setup for first equation
+## Setup and execute first row
 
 ~~~~
+3 . 1 2 STO A
+2 . 5 6 STO B
+
 Alpha A
 X^2
 +
 Alpha A
 -
 ln
-Alpha B
-~~~~
-
-Setup requires 10 keystrokes.
-
-## Execution for first equation
-
-~~~~
-2nd ALGB
- A? 3.12
+B
 =
- B? 2.56
-=
- Answer shown
-~~~~
 
-4 keys per row, only the numbers that change have to be entered.  Execution requires 105 keystrokes.  Total for first equation is 115 keystrokes.
-
-## Setup for second equation
-
-~~~~
 ln
 Alpha B
 X^2
-~~~~
-
-Setup requires four keystrokes.
-
-## Execution for second equation
-
-~~~~
-2nd ALGB
- B? 2.56
 =
- Shows answer
 ~~~~
 
-Execution requires 3 keystrokes plus the keystrokes for the numbers.  Total for second equation is 57 keystrokes.
+27 keystrokes for setup and first row's answers.
 
-Total keystrokes for both equations is 172.
+## Execution
+
+~~~~
+1 . 2 8 STO B
+UP UP =
+UP UP =
+
+.64 STO B
+UP UP =
+UP UP =
+
+etc.
+~~~~
+8 keystrokes required when one number changes.  12 keystrokes required when both numbers change (in this case you have to hit 3 UPs instead of 2 before the =).
+
+141 keystrokes for execution of remaining 11 rows.
+
+Total of 168 keystrokes.
 
 ## Comments
 
-This calculator is similar to the Casio fx-115ES (it has natural textbook entry and display), except that its automatic equation evaluation feature does not support multiple equations at once.  Therefor for the benchmark, we evaluate each on its own.
+This calculator is similar to the Casio fx-115ES (it has natural textbook entry and display), except that its automatic equation evaluation feature ("ALGB" key) does not support multiple equations at once, and so it ends up being faster to use the "replay" buffer (replaying both equations after adjusting the input variables) than to use it.
 
 Constants are labeled with their symbols and units! (text would be nice)
 
@@ -66,9 +58,10 @@ It has a table generator feature, but like the fx-115ES PLUS2 you can not edit t
 
 History is retained when you turn the calculator off, but is not retained when you change modes.
 
-I'm not a fan of the keyboard layout:
+The keyboard is a mixed bag:
 * ANS key is shifted
-* Backspace key is too small and not at the corner
+* Backspace key is too small
+* STO key is not shifted, making the benchmark faster
 
 The craziest feature of this calculator is that is supports base 5!  (it's the key labeled PEN).  I'm not sure why it has this..
 
