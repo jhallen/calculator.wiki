@@ -1,5 +1,7 @@
 [Casio's sales page for fx-9750GII](https://www.casio.com/products/calculators/graphing/fx-9750gii)
+
 [Casio's sales page for fx-9750GIII](https://www.casio.com/products/calculators/graphing/fx-9750giiiwe)
+
 [Casio's sales page for fx-CG50 "PRIZM"](https://www.casio.com/products/calculators/graphing/fx-cg50prizm)
 
 ## Setup
