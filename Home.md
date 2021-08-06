@@ -28,11 +28,13 @@ The numbers are:
 <tr><td>17.63</td><td>5.28</td><tr>
 </table>
 
-The score is the number of keystrokes needed compute the transformed numbers including all keystrokes used for setup and editing.  For example, each arrow key-press counts as a keystroke.  Each time you hit a modifier key (such as Shift, 2nd, or Alpha) also counts as a keystroke.
-
 Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it gets a better score.
 
-A lower score means the calculator is better and makes you faster.
+The score is the number of keystrokes needed compute the transformed numbers including all keystrokes used for setup and editing.  For example, each arrow key-press counts as a keystroke.  Each time you hit a modifier key (such as Shift, 2nd, or Alpha) also counts as a keystroke.
+
+## Results
+
+(lower is better)
 
 <table>
 <tr><th>Calculator</th><th>Score</th>
