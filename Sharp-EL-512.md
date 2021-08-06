@@ -50,12 +50,12 @@ COMP
 
 Each row requires four keystrokes plus the keystrokes for the numbers.  All numbers must be entered.
 
-Execution requires 147 keystrokes.
+Execution of the remaining 11 rows requires 135 keystrokes.
 
-Total is 180 keystrokes.
+Total is 176 keystrokes.
 
 ## Comments
 
-This is a formula programmable version of the EL-506.  This calculator has no program editing or feedback, you enter the program blind.  The recording occurs as a side effect of normal operations, and this creates problems.  The default input value is 0, and the natural log of 0 is an error.  To work around this, you enter a stray 1 after the [x].
+This is a formula programmable version of the EL-506.  This calculator has no program editing or feedback, instead it records your keystrokes while you perform an example calculation.  So for the benchmark we calculate the first row.  Hit [x] before each number which is to be replaced by user input during execution.
 
-The memory functions are also strange- they are intended to be used as auto-multiplying constants.  This is why there are more stray 1s before the memory recall (Kn).
+The memory functions are also strange- they are intended to be used as auto-multiplying constants.  This is why there are stray 1s before the memory recall (Kn).
