@@ -48,7 +48,7 @@ Total is 176 keystrokes.
 
 ## Comments
 
-I think this is the first calculator that includes an input line buffer, no doubt inspired by their previous BASIC pocket computers.  You enter a mathematical expression into the buffer, edit it, then hit EXE- "execute" to evaluate it.  Formula were entered in FORTRAN notation instead of RPN or Algebraic, just like a real computer.  In fact, the input buffer holds a one-line program which can be composed of multiple statements and expressions- it's a pocket sized REPL.
+I think this is the first calculator that includes an input line buffer, no doubt inspired by Casio's (and Sharp's) previous BASIC pocket computers.  You enter a mathematical expression into the buffer, edit it, then hit EXE- "execute" to evaluate it.  Formula were entered in FORTRAN notation instead of RPN or Algebraic, just like a real computer.  In fact, the input buffer holds a one-line program which can be composed of multiple statements and expressions- it's a pocket sized REPL.
 
 This was my go-to calculator in college and was widely available since Radio Shack sold it as the EC-4020.
 
