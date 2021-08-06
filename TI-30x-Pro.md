@@ -31,7 +31,6 @@ X X   (hit twice for Y)
 
 Execution of the first equation requires five keystrokes per row.  Only numbers that change have to be entered.  Total keystrokes for first equation execution is 117.  Including setup it's 125.
 
-
 ## Setup for second equation
 
 ~~~~
@@ -69,7 +68,7 @@ The built-in constants have descriptions, symbols and units!
 
 The built-in unit conversions have descriptions.
 
-Multi-function keys operate differently on this calculator. Instead of a modifier, you just repeatedly hit the key to cycle through the alternatives, which are shown on the screen.
+Multi-function keys operate differently on this calculator. Instead of a modifier, you just repeatedly hit the key to cycle through the alternatives, which are shown on the screen.  This means the X requires only a single keystroke, but that STO key requires a completing Enter since an unknown number keystrokes are needed to select the variable.
 
 The bad:
 
@@ -85,3 +84,5 @@ I don't like some things about the keyboard layout:
 * EE is way up in the middle
 * ANS is shifted (but often ANS is automatically inserted)
 * Delete (backspace) key should be where the clear key is
+
+The replay feature allows you to step through both your past input and the results (unlike Casio and Sharp, where you step through only your input).  This means that you have to hit twice as many arrow keys to get your input.  If you did the benchmark by using replay (as on a Casio fx-300MS) then the score would be 305.
