@@ -1,4 +1,4 @@
-[TI-84 Wikipedia Entry](https://en.wikipedia.org/wiki/TI-84_Plus_series)
+[TI-84 Plus Wikipedia Entry](https://en.wikipedia.org/wiki/TI-84_Plus_series)
 
 ## Setup
 
