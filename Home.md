@@ -40,7 +40,7 @@ A lower score means the calculator is better and makes you faster.
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
 <tr><td><a href="Casio-fx-4500P">Casio fx-4500p</a></ts><td>126</td>
 <tr><td><a href="Casio-fx-5800P">Casio fx-5800p</a></ts><td>126</td>
-<tr><td><a href="TI-59">TI-59</a></ts><td>139</td>
+<tr><td><a href="TI-59">TI-59</a></ts><td>138</td>
 <tr><td><a href="HP-33s">HP-33s (RPN mode)</a></ts><td>143</td>
 <tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>144</td>
 <tr><td><a href="HP-35s">HP-35s (RPN mode)</a></ts><td>148</td>
