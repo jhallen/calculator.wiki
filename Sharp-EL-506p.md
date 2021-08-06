@@ -44,4 +44,4 @@ It has one non-obvious feature: when you perform a calculation, it remembers the
 =      -> Shows answer of 980
 ~~~~
 
-Compared with the TI-30, the EL-506 does have better editing: the right arrow is a backspace key that works for editig the number currently being entered.
+Compared with the TI-30, the EL-506 does have better editing: the right arrow is a backspace key that works for editing the number currently being entered.
