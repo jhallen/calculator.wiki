@@ -7,11 +7,10 @@
 ~~~~
 2nd LRN 1:    Enter learn mode, program 1:
 
-[x]           Read first number
+[x] 3 . 1 2   First number
 2nd STO 1
 
-[x]           Read second number
-1
+[x] 2 . 5 6   Second number
 2nd STO 2
 
 1             First equation
@@ -31,14 +30,14 @@ X^2
 ln
 
 2nd LRN       Exit learn
+1:            Start program
 ~~~~
 
-Setup requires 33 keystrokes.
+Setup requires 41 keystrokes and completes the first row.
 
 ## Execution
 
 ~~~~
-1:
 3 . 1 2 
 COMP
 2 . 5 6
@@ -46,6 +45,7 @@ COMP
   -> First answer
 COMP
   -> Second answer
+COMP
 ~~~~
 
 Each row requires four keystrokes plus the keystrokes for the numbers.  All numbers must be entered.
