@@ -30,7 +30,7 @@ The numbers are:
 
 Notice that there are duplicate numbers in the table.  If the calculator can reuse already entered numbers, then it gets a better score.
 
-The score is the number of keystrokes needed compute the transformed numbers including all keystrokes used for setup and editing.  For example, each arrow key-press counts as a keystroke.  Each time you hit a modifier key (such as Shift, 2nd, or Alpha) also counts as a keystroke.
+The score is the number of keystrokes needed to compute the transformed numbers including all keystrokes used for setup and editing.  For example, each arrow key-press counts as a keystroke.  Each time you hit a modifier key (such as Shift, 2nd, or Alpha) also counts as a keystroke.
 
 ## Results
 
