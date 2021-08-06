@@ -2,7 +2,7 @@
 
 My calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a better score.
 
-So here is the benchmark problem: you have a table of pairs of numbers, A and B.  You must put these through formulas to produce two output numbers, X and Y.  I think this is a pretty representative problem- perhaps you have collected some data from an experiment, and need to transform this data before presenting it.
+So here is the benchmark problem: you have a table of pairs of numbers, A and B.  You must put these through two formulas to produce two output numbers, X and Y.  I think this is a fairly representative calculator problem- perhaps you have collected some data from an experiment, and need to transform this data before presenting it.
 
 The formulas are:
 
