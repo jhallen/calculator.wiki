@@ -35,7 +35,7 @@ Total of 168 keystrokes for fx-9750GII and 172 keystrokes for fx-9750GIII and fx
 
 ## Comments
 
-Casio's graphical calculators have fx-4000p style programming: they do not have the improved input prompting of the fx-4500p or fx5800p (or even the quick formula evaluation "CALC" button of the recent non-programmables).  So this means that the input command does not offer the user the old value of the variable during input.  The triangle symbol (as on the fx-4000p) displays the latest result and waits for the user to hit a key.  But on calculators with multiple lines, there should be a way to print multiple results without pausing.  These calculators provide no easy way to do it (unlike TI-84).
+Casio's graphical calculators have fx-4000p style programming: they do not have the improved input prompting of the fx-4500p or fx-5800p (or even the quick formula evaluation "CALC" button of the recent non-programmables).  So this means that the input command does not offer the user the old value of the variable to possibly keep during input.  The triangle symbol (as on the fx-4000p) displays the latest result and waits for the user to hit a key.  But on calculators with multiple lines, there should be a way to print multiple results without pausing.  These calculators provide no easy way to do it (unlike TI-84).
 
 The replay feature of these calculators is a little strange: you must hit AC (clear screen) before you can scroll through the previous lines.
 
