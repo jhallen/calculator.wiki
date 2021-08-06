@@ -61,7 +61,7 @@ History is retained when you turn the calculator off, but is not retained when y
 The keyboard is a mixed bag:
 * ANS key is shifted
 * Backspace key is too small
-* STO key is not shifted, making the benchmark faster
+* STO key is not shifted, making the benchmark faster (it beats the Casio fx-300MS because of this)
 
 The craziest feature of this calculator is that is supports base 5!  (it's the key labeled PEN).  I'm not sure why it has this..
 
