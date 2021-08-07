@@ -46,13 +46,11 @@ Setup requires 53 keystrokes.
 ## Execution
 
 ~~~~
-3.12
+3 . 1 2 R/S
+2 . 5 6 R/S
+  Shows 11.91 (first answer)
 R/S
-2.56
-R/S
-11.91
-R/S
-1.88
+  Shows 1.88 (second answer)
 R/S
 ~~~~
 
