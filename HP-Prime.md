@@ -47,3 +47,6 @@ The Prime is HP's competitor to TI's Nspire CX.  The Nspire gets a better score 
 * Commands on the Nspire do not require terminating semicolons
 * Disp (the Nspire's PRINT command) can take a comma separated list of expressions to print
 * Request (the Nspire's INPUT command) pops up a window which leaves enough of the background screen visible for the user to see the previous results.  Since the Prime's INPUT command does block the entire window, we have to add a loop checking for keyboard input to allow the user to see the result.  This means that three keystrokes are needed per row instead of two.
+
+Aside from this, it's nice that on the Nspire you can define the program right in the calculator window instead of having to open a separate text editor.
+
