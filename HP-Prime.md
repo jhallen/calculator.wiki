@@ -50,7 +50,7 @@ The Prime is HP's competitor to TI's Nspire CX.  The Nspire gets a better score 
 
 Aside from this, it's nice that on the Nspire you can define the program right in the calculator window instead of having to open a separate text editor.
 
-Like the Nspire, the Prime has a spreadsheet application.  Like the Nspire, you can position the cursor on the cell header and enter an equation for the entire column.  You must prefix the equation with = for it use put the formula in each cell of the column instead of the value.  When you do this on the Nspire, you use the column names A and B in your equation.  On the Prime, A and B are reserved as global calculator variables (which can certainly be an advantage).  So it means you must rename the column headers on the Prime (with Format 1 (NAME) once you have placed the cursor on the header).
+Like the Nspire, the Prime has a spreadsheet application.  Like the Nspire, you can position the cursor on the cell header and enter an equation for the entire column.  You must prefix the equation with = for it to put the formula in each cell of the column instead of the value.  When you do this on the Nspire, you use the column names A and B in your equation.  On the Prime, A and B are reserved as global calculator variables (which can certainly be an advantage).  So it means you must rename the column headers on the Prime (with Format 1 (NAME) once you have placed the cursor on the header).  Once you have renamed them, you can use them in the column formula.
 
 Copy and pasting cells on the Prime is little more tedious- you must indicate whether you want to copy the formula or the value during each paste.
 
