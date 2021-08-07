@@ -24,6 +24,8 @@ Run      Run program (A1 is still selected)
 
 73 keystrokes are needed for setup.
 
+The program is named "A1" because all single letter names are reserved as calculator global variables.
+
 ## Execute
 
 ~~~~
