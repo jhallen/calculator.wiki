@@ -47,4 +47,6 @@ Note that to abort the infinite loop, one must hold the on key down for a few se
 
 ## Comments
 
+It's nice that you can define a program right in the middle of the calculator (vs. having to open an editor window as on the HP Prime).
+
 This calculator has a spreadsheet application.  It works fairly well for this benchmark (though with more keystrokes because all numbers have to be typed in).  Once you have your data loaded into the spreadsheet you can enter an equation into a column which is applied to each cell within the column.  The equation should use "a" to refer to a number from the first column, "b" for a number from the second column- just "a", not "a1".
