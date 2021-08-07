@@ -28,7 +28,7 @@ Setup requires 44 keystrokes.
 ~~~~
 3 . 1 2 Enter
 2 . 5 6 Enter
-  -> Two results shown
+  Shows both result and loops
 ~~~~
 
 Execution requires two keystrokes plus the numbers for each row.  All numbers have to be entered.
