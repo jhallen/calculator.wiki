@@ -28,9 +28,9 @@ fx-9750GIII and fx-CG50 have to be in "line input" mode (instead of textbook mod
 EXE
 3 . 1 2 EXE
 2 . 5 6 EXE
-  -> Shows first answer
+  Shows first answer
 EXE
-  -> Shows second answer
+  Shows second answer
 ~~~~
 
 Execution requires 4 keystrokes per row, plus the keystrokes needed for the numbers.  All numbers have to be entered.
