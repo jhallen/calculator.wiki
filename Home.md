@@ -1,4 +1,4 @@
-# Joe's Calculator Benchmark
+# Calculator User Interface Benchmark
 
 My calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a better score.
 
