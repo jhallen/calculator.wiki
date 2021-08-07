@@ -30,7 +30,7 @@ Setup is 17 keystrokes.
 
 ~~~~
 3 . 1 2 =
-down arrow 2 . 5 6 =
+Down 2 . 5 6 =
 =
   11.914 (first answer)
 =
