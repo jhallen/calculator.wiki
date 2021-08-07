@@ -27,11 +27,11 @@ ln
 ## Execution
 
 ~~~~
-1 . 2 8 Shift STO B Uparw Uparw =  Modify B, replay first equation
-Uparw Uparw =                      Replay second equation
+1 . 2 8 Shift STO B Up Up =        Modify B, replay first equation
+Up Up =                            Replay second equation
 
-. 6 4 Shift STO B Uparw Uparw =    Modify B, replay equation
-Uparw Uparw =                      Replay second
+. 6 4 Shift STO B Up Up =          Modify B, replay equation
+Up Up =                            Replay second
 
 etc.
 
