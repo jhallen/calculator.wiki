@@ -56,4 +56,6 @@ Like the Nspire, the Prime has a spreadsheet application.  Like the Nspire, you 
 
 Copy and pasting cells on the Prime is little more tedious- you must indicate whether you want to copy the formula or the value during each paste.
 
-The industrial design of the Prime is very nice, but I have trouble reading the dark blue text on the black background of some of the keys.
+The industrial design of the Prime is very nice, but I have trouble reading the dark blue text on the black background of some of the keys.  
+The Prime has a touch screen, which is very nice for graphs because it supports pinch-zoom.
+
