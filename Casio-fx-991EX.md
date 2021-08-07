@@ -54,8 +54,6 @@ This one has a higher resolution display than the fx-115ES PLUS2.  This allows t
 
 Like the fx-115ES PLUS2, it has a table generator application.  But it has been enhanced for the fx-991EX: once the table is generated, you can edit cells of the left-most column (which is the independent variable).
 
-The fx-991EX has a spreadsheet application.
-
 "Calc" has very nice automatic prompting.  It prompts with both the variable names and previous values.  When results are displayed, it shows the formula that generated them.
 
 This calculator has Casio's textbook entry and display methods.  These are a real enhancement over the traditional RPN, Algebraic and FORTRAN entry methods.
@@ -69,6 +67,9 @@ This calculator has many functions, but very few are buried in menus.  They are 
 There is now a menu for built-in constants (vs. numbered constants in the fx-115ES PLUS2): they are labeled with their common symbol, but still lack descriptive text or units.
 
 There is now a menu for built-in conversions (vs. numbered constants in the fx-115ES PLUS2), but the conversions are limited- for example you can not convert between arbitrary length units, only between a small subset of them.
+
+The fx-991EX has a spreadsheet application.  Here are some notes about it:
+
 
 ### Things I don't like
 
