@@ -77,13 +77,11 @@ RPN setup requires 38 keystrokes.
 ## Execution
 
 ~~~~
-3 . 1 2
+3 . 1 2 R/S
+2 . 5 6 R/S
+  Shows first answer
 R/S
-2 . 5 6
-R/S
-  -> Shows first answer
-R/S
-  -> Shows second answer
+  Shows second answer
 R/S
 ~~~~
 
