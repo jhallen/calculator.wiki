@@ -63,7 +63,7 @@ Repeatedly hitting Exit should bring you back to "Comp" mode, but it brings you 
 
 fx-5800p has a table generator like the fx-115ES PLUS2: you can not edit cells of the independent variable column.
 
-Few programming keys are available in the normal "Comp" mode.  Only -> (save to variable) is available in the programming menu from Comp mode.  It's annoying that this fundamental operation is buried in a menu.  The calculator does provides interactive STO and RCL keys for setting and getting variables, but this doesn't fit well with Casio's line editor paradigm.  The prompt command '?' is not available in Comp mode.
+Few programming keys are available in the normal "Comp" mode.  Only -> (save to variable) is available in the programming menu from Comp mode.  It's annoying that this fundamental operation is buried in a menu.  The calculator does provides interactive STO and RCL keys for setting and getting variables, but this doesn't fit well with Casio's line editor paradigm (although they do save keystrokes when you replay operations from the history buffer- see the fx-300MS page).  The prompt command '?' is not available in Comp mode.
 
 The case is cheap plastic and has a flimsy hinged door.  It's difficult to see the dark red labels on the black plastic background.
 
