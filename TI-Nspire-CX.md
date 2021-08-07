@@ -27,7 +27,7 @@ Key:
 * **Enter** is the larger enter key, it competes the unit.
 * **()** is the left parenthesis key- it inserts opening and closing and leaves cursor in the middle
 
-Setup requires 59 keystrokes (not including the document setup).
+Setup requires 61 keystrokes (including the document setup).
 
 ## Execute
 
@@ -43,7 +43,7 @@ Note that to abort the infinite loop, one must hold the on key down for a few se
 
 81 keystrokes are required for execution.
 
-140 total keystrokes.
+142 total keystrokes.
 
 ## Comments
 
