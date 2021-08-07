@@ -21,15 +21,13 @@ X X   (hit twice for Y)
 ## Execution for first equation
 
 ~~~~
-2nd Eval
-  Enter
-    3.12
-  Enter
-    2.56
-  Enter
+2nd Eval Enter
+3 . 1 2 Enter
+2 . 5 6 Enter
+  Shows answer
 ~~~~
 
-Execution of the first equation requires five keystrokes per row.  Only numbers that change have to be entered.  Total keystrokes for first equation execution is 117.  Including setup it's 125.
+Execution of the first equation requires five keystrokes per row plus the keystrokes for the numbers.  Only numbers that change have to be entered.  Total keystrokes for first equation execution is 117.  Including setup it's 125.
 
 ## Setup for second equation
 
