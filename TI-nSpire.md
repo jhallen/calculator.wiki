@@ -39,6 +39,10 @@ Setup requires 59 keystrokes (not including the document setup).
 
 The Request command shows a pop-up window asking for the variable.  The field in this window remember the previous entered value and offers it as the default.  Therefore only the numbers that change on each row have to be entered.
 
+Note that to abort the infinite loop, one must hold the on key down for a few seconds and then press enter.
+
 81 keystrokes are required for execution.
 
-A total of 140 keystrokes.
+140 total keystrokes.
+
+## Comments
