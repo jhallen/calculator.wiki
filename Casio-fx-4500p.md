@@ -44,7 +44,7 @@ Total is 126 keystrokes.
 
 ## Comments
 
-This programmable calculator has a "1.5 line" display, meaning that is has one dot-matrix alphanumeric line (for the line input edit buffer and alphanumeric prompts) and one seven segment line (for the numeric result).
+This programmable calculator has a "1.5 line" display, meaning that is has one dot-matrix alphanumeric line (for the line input edit buffer and alphanumeric prompts) and one seven segment line (for the numeric result).  It is a big enhancement over the fx-4000p.
 
 It has nice automatic input with prompting for variables.  By default all variables which are read before written to are so prompted with their name and old value for the user to possibly change.  But if you include the "Fixm" command then you can select specific variables for input by surrounding them with brackets, like {A}.  This is a little weird compared with explicit input, but it sure makes the benchmark program short.
 
@@ -60,7 +60,7 @@ If..Else..Endif construct has been added (the syntax is test-expression => if-st
 
 Pause command has been added, for intentional delays.
 
-Labels (for Goto) are now alphanumeric (instead of single digit as on fx-4000p).  Likewise, the Prog command, which is used for calling programs as subroutines, now required the full alphanumeric filename.
+Labels (for Goto) are now alphanumeric (instead of single digit as on fx-4000p).  Likewise, the Prog command, which is used for calling programs as subroutines, now requires the full alphanumeric filename.
 
 This calculator supports fractions and has built-in numeric integration.
 
