@@ -46,4 +46,4 @@ Note that you have to press the On key to abort the loop.
 The Prime is HP's competitor to TI's Nspire CX.  The Nspire gets a better score for a number of reasons:
 * Commands on the Nspire do not require terminating semicolons
 * Disp (the Nspire's PRINT command) can take a comma separated list of expressions to print
-* Request (the Nspire's INPUT command) pops up a window which leaves enough of the background screen visible for the user to see the previous results.  Since the Prime's INPUT command does block the entire window, we have to add a loop checking for keyboard input to allow the user to see the result.
+* Request (the Nspire's INPUT command) pops up a window which leaves enough of the background screen visible for the user to see the previous results.  Since the Prime's INPUT command does block the entire window, we have to add a loop checking for keyboard input to allow the user to see the result.  This means that three keystrokes are needed per row instead of two.
