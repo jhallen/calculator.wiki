@@ -42,10 +42,9 @@ Setup for second equation is just 3 keystrokes.
 ## Execution for second equation
 
 ~~~~
-2nd Eval
-  Enter
-    2.56
-  Enter
+2nd Eval Enter
+2 . 5 6 Enter
+  Shows answer
 ~~~~
 
 Execution of the second equation requires four keystrokes per row.  Total keystrokes for second equation execution is 61.  Including setup it's 64.
