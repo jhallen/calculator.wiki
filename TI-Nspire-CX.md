@@ -1,3 +1,5 @@
+[TI's sales page for Nspire CX](https://education.ti.com/en/products/calculators/graphing-calculators/ti-nspire-cx)
+
 ## Setup
 
 Before setup, you must be in a calculator document, not the scratchpad.  The reason is that you can not write programs from within the scratchpad.  Follow these steps:
