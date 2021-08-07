@@ -65,7 +65,7 @@ The built-in constants have descriptions, symbols and units!
 
 The built-in unit conversions have descriptions.
 
-Multi-function keys operate differently on this calculator. Instead of a modifier, you just repeatedly hit the key to cycle through the alternatives, which are shown on the screen.  This means the X requires only a single keystroke, but that STO key requires a completing Enter since an unknown number keystrokes are needed to select the variable.
+Multi-function keys operate differently on this calculator. Instead of a modifier, you just repeatedly hit the key to cycle through the alternatives, which are shown on the screen.  So the variable X requires only a single keystroke and Y requires two keystrokes of the same key. A consequence of this method is that the STO key requires a completing Enter since an unknown number keystrokes are needed to select the variable.
 
 The bad:
 
