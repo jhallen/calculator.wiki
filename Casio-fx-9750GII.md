@@ -46,3 +46,12 @@ Casio's graphical calculators have fx-4000p style programming: they do not have 
 The replay feature of these calculators is a little strange: you must hit AC (clear screen) before you can scroll through the previous lines.
 
 The newer calculators have the textbook entry and display methods.  This is nice, but when in this mode, you lose access to the programming features.
+
+The newer calculators have a spreadsheet application.  Naturally we could consider it for the benchmark: it will be slower because all data has to be entered first.  Here are some notes about it:
+
+* You can't enter a number and hit an arrow key, you must hit EXE after entering the cell contents, then the cursor moves to the next cell below.
+* To enter a formula into a cell, prefix it with =
+* It supports cell references just like on a PC spreadsheet: "=A1+B1" enters a formula that adds cells A1 and B1.
+* There is a Fill feature, where first you select a range of cells (use Shift-Clip to select the cells).  You then enter contents which are inserted into the range.  I don't like it because the fill pop-up covers the spreadsheet, you should be able to look at it while entering the formula.
+
+The spreadsheet application of TI-Nspire CX is a lot nicer... you can enter a formula into a column (not a cell)- it is automatically applied to each cell of the column.
