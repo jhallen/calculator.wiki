@@ -47,14 +47,12 @@ Setup requires 47 keystrokes.
 ## Execution
 
 ~~~~
-3.12
+3 . 1 2 EXE
+2 . 5 6 EXE
+ Shows 11.91 (first answer)
 EXE
-2.56
-EXE
- Shows 11.91
-EXE
- Shows 1.88
-EXE
+ Shows 1.88 (second answer)
+EXE (loops)
 ~~~~
 
 Execution requires 4 keystrokes, plus the keystrokes for the numbers.  Only changed numbers have to be entered.
