@@ -1,0 +1,41 @@
+## Setup
+
+Before setup, you must be in a calculator document, follow these steps:
+1. Type 'on', turn on calculator
+2. Type '1', "New Document"
+3. Type '1', Add Calculator
+
+The reason is that you can not write programs from within "Scratchpad".
+
+~~~~
+Menu 1 1                                                     Define
+f () -> = Menu 9 3                                             f() = Prgm
+Menu 9 5 7                                                         Loop
+Menu 9 7 2 Ctrl "" a -> , a Return                                   Request "a",a
+Menu 9 7 2 Ctrl "" b -> , b Return                                   Request "b",b
+Menu 9 7 1 a x^2 + a - Ctrl ln b -> , Ctrl ln b x^2 Return           Disp a^2+a-ln(b), ln(b^2)
+                                                                   EndLoop
+                                                                EndPrgm
+Enter
+
+f () Enter
+~~~~
+
+Key:
+* **->** mean right arrow
+* **Return** means the key in the lower right corner
+* **Enter** is the larger enter key
+* **()** is the left parenthesis key- it inserts opening and closing and leaves cursor in the middle
+
+Setup requires 59 keystrokes (not including the document setup).
+
+## Execute
+
+~~~~
+3 . 1 2 Enter
+2 . 5 6 Enter
+  Shows two results
+~~~~
+
+The Request command shows a pop-up window asking for the variable.  The field in this window remember the previous entered value and offers it as the default.  Therefore only the numbers that change on each row have to be entered.
+
