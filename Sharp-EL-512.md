@@ -42,10 +42,10 @@ Setup requires 41 keystrokes and completes the first row.
 COMP
 2 . 5 6
 COMP
-  -> First answer
+  Shows irst answer
 COMP
-  -> Second answer
-COMP
+  Shows second answer
+COMP  (Loops)
 ~~~~
 
 Each row requires four keystrokes plus the keystrokes for the numbers.  All numbers must be entered.
