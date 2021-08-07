@@ -46,15 +46,13 @@ Setup required 43 steps.
 ## Execution
 
 ~~~~
-3 . 1 2
+3 . 1 2 R/S
+2 . 5 6 R/S
+  Shows first answer
 R/S
-2 . 5 6
+  Shows second answer
 R/S
-  -> first answer
-R/S
-  -> second answer
-R/S
-  loop
+  Loops
 ~~~~
 
 Execution requires 4 keystrokes per row, plus the keystrokes for the numbers.  Only numbers which have changes have to be entered.
