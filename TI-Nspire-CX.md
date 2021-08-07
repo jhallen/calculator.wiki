@@ -23,8 +23,8 @@ f () Enter
 
 Key:
 * **->** mean right arrow
-* **Return** means the key in the lower right corner
-* **Enter** is the larger enter key
+* **Return** means the key in the lower right corner.  It used to break lines within a single unit.
+* **Enter** is the larger enter key, it competes the unit.
 * **()** is the left parenthesis key- it inserts opening and closing and leaves cursor in the middle
 
 Setup requires 59 keystrokes (not including the document setup).
