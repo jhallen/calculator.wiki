@@ -30,10 +30,10 @@ Setup is 21 keystrokes.
 ~~~~
 3 . 1 2 EXE
 2 . 5 6 EXE
-  11.914 (first answer)
+  Shows 11.914 (first answer)
 EXE
-  1.88 (second answer)
-EXE (loop)
+  Shows 1.88 (second answer)
+EXE (loops)
 ~~~~
 
 Execution requires four keystrokes per number pair, plus the keystrokes needed to enter the numbers.  Only numbers that have changed between rows have to be entered.
