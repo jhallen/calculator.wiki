@@ -27,16 +27,16 @@ X^2
 
 ~~~~
 1 . 2 8 STO B    Change number
-UP UP =          Replay first equation
-UP UP =          Replay second equation
+Up Up =          Replay first equation
+Up Up =          Replay second equation
 
 .64 STO B        Change number
-UP UP =          Replay first equation
-UP UP =          Replay second equation
+Up Up =          Replay first equation
+Up Up =          Replay second equation
 
 etc.
 ~~~~
-8 keystrokes required when one number changes.  12 keystrokes required when both numbers change (in this case you have to hit 3 UPs instead of 2 before the =).
+8 keystrokes required when one number changes.  12 keystrokes required when both numbers change (in this case you have to hit 3 Ups instead of 2 before the =).
 
 141 keystrokes for execution of remaining 11 rows.
 
