@@ -69,7 +69,11 @@ There is now a menu for built-in constants (vs. numbered constants in the fx-115
 There is now a menu for built-in conversions (vs. numbered constants in the fx-115ES PLUS2), but the conversions are limited- for example you can not convert between arbitrary length units, only between a small subset of them.
 
 The fx-991EX has a spreadsheet application.  Here are some notes about it:
-
+* You can't enter a number and hit an arrow key, you must hit = after entering the cell contents, then the cursor moves to the next cell below.
+* To enter a formula into a cell, prefix it with = (hit Alpha CALC to enter =)
+* It supports cell references just like on a PC spreadsheet: "=A1+B1" enters a formula that adds cells A1 and B1.
+* There are cut and paste and fill operations available.  Ranges have to be entered manually, as in C1:C3.
+* Spreadsheet contents are not preserved when calculator is turned off
 
 ### Things I don't like
 
