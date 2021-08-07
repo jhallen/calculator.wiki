@@ -1,11 +1,9 @@
 ## Setup
 
-Before setup, you must be in a calculator document, follow these steps:
+Before setup, you must be in a calculator document, not the scratchpad.  The reason is that you can not write programs from with the scratchpad.  Follow these steps:
 1. Type 'on', turn on calculator
 2. Type '1', "New Document"
 3. Type '1', Add Calculator
-
-The reason is that you can not write programs from within "Scratchpad".
 
 ~~~~
 Menu 1 1                                                     Define
