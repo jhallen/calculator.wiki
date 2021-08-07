@@ -1,6 +1,6 @@
 # Calculator User Interface Benchmark
 
-This calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a better score.
+This calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a better score.  How the benchmark is implemented on each calculator will give you a good idea of how refined the user interface it.
 
 So here is the benchmark problem: you have a table of pairs of numbers, A and B.  You must put these through two formulas to produce two output numbers, X and Y.  I think this is a fairly representative calculator problem- perhaps you have collected some data from an experiment, and need to transform this data before presenting it.
 
