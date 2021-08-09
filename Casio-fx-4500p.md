@@ -80,4 +80,6 @@ The syntax for assigning variables has changed.  The old way was "expr -> variab
 
 There are too many keys as it is on this calculator, but Casio felt the need to include redundant STO (store), RCL (recall) and M+ keys as a second way to access variables.
 
+It has no complex number support.
+
 The calculator stores 1103 program steps, but there are still no ports.
