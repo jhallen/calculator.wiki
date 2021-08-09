@@ -44,3 +44,5 @@ A simple program is used for the benchmark.  TI-84 gets a good score because you
 The benchmark assumes the program source file does not already exist and has to be created from scratch.  The programming menu does not provide a way to delete existing programs (there is a separate sequence for that).  Perhaps more likely is that you have a simple program like this that you edit new equations into.
 
 It's annoying that the programming commands are all in menus, but at least you can enter them with a deterministic set of keystrokes (like Prgm -> 2 for PROMPT).
+
+TI-84 has good complex number support, it can calculate e^(1+i).
