@@ -65,3 +65,4 @@ The keyboard is a mixed bag:
 
 The craziest feature of this calculator is that is supports base 5!  (it's the key labeled PEN).  I'm not sure why it has this..
 
+This calculator has some complex number support, but can not calculate e^(i+1).
