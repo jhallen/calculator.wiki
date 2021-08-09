@@ -57,7 +57,7 @@ This is TI's take on the Casio fx-115ES PLUS2.  It has advantages and disadvanta
 
 The good:
 
-It can do e^(i+1).
+It has good complex number support and can calculate e^(i+1).
 
 Supports textbook equation entry and display, and has exact results as well as decimal.
 
