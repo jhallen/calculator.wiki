@@ -81,3 +81,5 @@ This calculator is missing some features available on other recent Casio calcula
 * No unit conversions
 
 For a calculator with 28K of memory, it's annoying that there are still only 26 variables.  The variable Z can be used as an array (as in Z[34]), and you can dimension this one variable to a large size.  There are no string variables.
+
+It has some complex number support, but can not calculate e^(1+i).
