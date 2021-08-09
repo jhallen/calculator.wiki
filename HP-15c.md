@@ -60,3 +60,9 @@ Execution requires 4 keystrokes per row, plus the keystrokes for the numbers.  O
 Execution requires 105 keystrokes.
 
 Total is 148 keystrokes.
+
+## Comments
+
+This is the first calculator I ever saw that had good built-in complex number support.  It can calculate e^(1+i).
+
+Like all good HP calculators, it has the %change operator.
