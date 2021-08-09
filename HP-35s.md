@@ -110,4 +110,5 @@ Unfortunately, the calculator has no external ports.  Although it has a lot of m
 
 I like that few things are in menus: everything is on keys (though this means there are two shift keys).  There are no built-in constants and only a handful of built-in unit conversions.
 
-HP-35s has improved complex number support vs. the HP-33s: there is now an i key that actually works in algebraic mode.
+HP-35s has improved complex number support vs. the HP-33s: there is now an i key that actually works in algebraic mode and no need to prefix each complex operation with cplx.
+
