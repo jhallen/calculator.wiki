@@ -45,3 +45,5 @@ It has one non-obvious feature: when you perform a calculation, it remembers the
 ~~~~
 
 Compared with the TI-30, the EL-506 does have better editing: the right arrow is a backspace key that works for editing the number currently being entered.
+
+EL-506 has basic complex number support (add, subtract, multiply and divide), but even simple functions like inverse are not supported.
