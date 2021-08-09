@@ -70,3 +70,5 @@ Built-in constants are numbered, so you have to refer to a reference card.
 Built-in conversions are numbered, so you have to refer to a reference card.  The conversions are limited- for example you can not convert between arbitrary length units, only a small subset is supported.
 
 There is a table generator application (which generates a table from a formula from a simple sequence), but there is no way to edit the table once it has been generated.
+
+It has some complex number support but can not calculate e^(1+i).
