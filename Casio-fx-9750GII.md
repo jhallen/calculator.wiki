@@ -55,3 +55,5 @@ The newer calculators have a spreadsheet application.  Naturally we could consid
 * There is a Fill feature, where first you select a range of cells (use Shift-Clip to select the cells).  You then enter contents which are inserted into the range.  I don't like it because the fill pop-up covers the spreadsheet, you should be able to look at it while entering the formula.
 
 The spreadsheet application of TI-Nspire CX is a lot nicer... you can enter a formula into a column (not a cell)- it is automatically applied to each cell of the column.
+
+These calculators have good complex number support, they can calculate e^(1+i).
