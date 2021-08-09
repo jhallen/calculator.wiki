@@ -101,3 +101,5 @@ With the equation list feature, you can not evaluate several equations in one st
 Unfortunately, the calculator has no external ports.  Although it has a lot of memory, programs are likely to be small: there are only 26 letter variables, and 26 program labels.
 
 I like that few things are in menus: everything is on keys (though this means there are two shift keys).  There are no built-in constants and only a handful of built-in unit conversions.
+
+Complex number support on this calculator is interesting.  First, it only works in RPN mode.  Second, there is no complex mode.  Instead it has complex operators.  You prefix '+' with 'cplx' to get the complex version of '+'.  On the other hand, it does support e^(1+i).
