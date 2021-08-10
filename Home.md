@@ -40,11 +40,11 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 
 <table>
 <tr><th>Calculator</th><th>Score</th>
+<tr><td><a href="TI-59">TI-59</a></ts><td>101</td>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
 <tr><td><a href="Casio-fx-4500P">Casio fx-4500p</a></ts><td>126</td>
 <tr><td><a href="Casio-fx-5800P">Casio fx-5800p</a></ts><td>126</td>
-<tr><td><a href="TI-59">TI-59</a></ts><td>138</td>
 <tr><td><a href="TI-Nspire-CX">TI-Nspire CX</a></ts><td>142</td>
 <tr><td><a href="HP-33s">HP-33s (RPN mode)</a></ts><td>143</td>
 <tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>144</td>
