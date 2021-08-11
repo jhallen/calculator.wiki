@@ -116,4 +116,4 @@ Total is 148 keystrokes.
 
 This is the first calculator I ever saw that had good built-in complex number support.  It can calculate e^(1+i) and has complex factorial via the gamma function.
 
-Like all good HP calculators, it has the %change operator.
+Like all good HP calculators, it has the delta% operator to compute 100*(A-B)/B.
