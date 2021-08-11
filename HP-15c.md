@@ -5,27 +5,35 @@
 
 # User pushes method (fastest)
 
-This was suggested by user C.Ret on the Museum of HP Calculators forums.  The idea is to have two entry points attached to 
+This was suggested by user C.Ret on the Museum of HP Calculators forums.  The idea is to have two entry points assigned to keys.  The user picks which number he wants to enter then hits the key to indicate which number it is, A or B (which trigger the program).
 
 ## Setup
 
 ~~~~
-g P/R  f CLEAR PRGM                               Enter new program                      4                                      
+g P/R                                             Start recording                        2
+f (Clear)PRGM                                     New program (clear any existing)       2
 f LBL A  STO 0  GTO 1                               Code to input A and goto display     7 
 f LBL B  STO 1                                      Code to input B                      5
-f LBL 1  RCL 0 g x² RCL + 0 RCL 1  LN  -  f PSE     Display X=A²+A- LN B                16
-g LSTx  ENTER +                                     Display Y= LN B² = 2.LN B            4     
-g P/R  f PRGM                                     Halt, stop recording program           4
+f LBL 1  RCL 0 g x² RCL + 0 RCL 1 g LN  -  f PSE    Display X=A²+A-LN(B)                17
+g LSTx  ENTER +                                     Display Y= LN(B²) = 2*LN(B)          4     
+g P/R                                             Stop recording program                 2
+f USER                                            User mode                              2
 ~~~~
 
-40 keystrokes are required for setup.
+41 keystrokes are required for setup.
+
+Some tricks here:
+
+"RCL + 0" adds register 0 to X (the display).  This is shorter than "ENTER RCL 0 +".
+
+"f USER" puts the HP-15C into user mode, so that you can just hit A and B instead of g A or g B to start the program.
 
 ## Execution
 
 ~~~~
-2.56 B                              B first to avoid ln 0 error                          5
+2.56 B                              B first to avoid ln(0) error                         5
 3.12 A                                  first set of answers shown                       5
-              1.28  B                                                                    5
+              1.28  B                   second set of answers shown                      5
                .64  B                                                                    4
 6.24  A                                                                                  5
 2  RCL*0  A                             (12.48=2* 6.24)                                  5
@@ -40,7 +48,7 @@ g P/R  f PRGM                                     Halt, stop recording program  
 
 68 keystrokes are required for execution.
 
-108 total keystrokes are required.
+109 total keystrokes are required.
 
 # Calculator prompts method
 
