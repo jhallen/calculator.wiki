@@ -42,7 +42,8 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><th>Calculator</th><th>Score</th>
 <tr><td><a href="HP-15c">HP-15c</a></ts><td>109</td>
 <tr><td><a href="HP-48">HP-48S</a></ts><td>109</td>
-<tr><td><a href="TI-59">TI-59</a></ts><td>110</td>
+<tr><td><a href="TI-59">TI-59</a></ts><td>110</td
+<tr><td><a href="HP-28">HP-28</a></ts><td>110</td>>
 <tr><td><a href="HP-48">HP-48G</a></ts><td>111</td>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
