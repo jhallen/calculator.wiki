@@ -14,17 +14,17 @@ g P/R                                             Start recording               
 f (Clear)PRGM                                     New program (clear any existing)       2
 f LBL A  STO 0  GTO 1                               Code to input A and goto display     7 
 f LBL B  STO 1                                      Code to input B                      5
-f LBL 1  RCL 0 g x² RCL + 0 RCL 1 g LN  -  f PSE    Display X=A²+A-LN(B)                17
+f LBL 1  RCL 0 ENTER g x² + RCL 1 g LN  -  f PSE    Display X=A²+A-LN(B)                16
 g LSTx  ENTER +                                     Display Y= LN(B²) = 2*LN(B)          4     
 g P/R                                             Stop recording program                 2
 f USER                                            User mode                              2
 ~~~~
 
-41 keystrokes are required for setup.
+40 keystrokes are required for setup.
 
 Some tricks here:
 
-"RCL + 0" adds register 0 to X (the display).  This is shorter than "ENTER RCL 0 +".
+Was originally using "RCL + 0" to add register 0 to X (the display), which is shorter than "ENTER RCL 0 +".  But user Werner from MoHP points out that "RCL 0 ENTER g x² +" is even shorter.
 
 "f USER" puts the HP-15C into user mode, so that you can just hit A and B instead of g A or g B to start the program.
 
@@ -50,7 +50,7 @@ Some tricks here:
 
 Some tricks here: "2 RCL * 0" to enter the previous A, doubled.
 
-110 total keystrokes are required.
+109 total keystrokes are required.
 
 # Calculator prompts method
 
