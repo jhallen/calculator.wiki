@@ -41,6 +41,7 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <table>
 <tr><th>Calculator</th><th>Score</th>
 <tr><td><a href="TI-59">TI-59</a></ts><td>101</td>
+<tr><td><a href="HP-15c">HP-15c</a></ts><td>109</td>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
 <tr><td><a href="Casio-fx-4500P">Casio fx-4500p</a></ts><td>126</td>
@@ -49,7 +50,6 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="HP-33s">HP-33s (RPN mode)</a></ts><td>143</td>
 <tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>144</td>
 <tr><td><a href="HP-35s">HP-35s (RPN mode)</a></ts><td>148</td>
-<tr><td><a href="HP-15c">HP-15c</a></ts><td>148</td>
 <tr><td><a href="HP-35s">HP-35s (Algebraic mode)</a></ts><td>150</td>
 <tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>152</td>
 <tr><td><a href="HP-41c">HP-41c</a></ts><td>158</td>
