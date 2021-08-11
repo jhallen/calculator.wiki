@@ -5,7 +5,7 @@
 
 # User pushes method (fastest)
 
-This was suggested by user C.Ret on the Museum of HP Calculators forums.  The idea is to have two entry points assigned to keys.  The user picks which number he wants to enter then hits the key to indicate which number it is, A or B (which trigger the program).
+This was suggested by user C.Ret on the Museum of HP Calculators forums.  The idea is to have two entry points assigned to keys.  The user picks which number he wants to enter then hits the key to indicate which number it is, A or B (which triggers the program).
 
 ## Setup
 
