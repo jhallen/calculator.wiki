@@ -24,7 +24,7 @@ f USER                                            User mode                     
 
 Some tricks here:
 
-Was originally using "RCL + 0" to add register 0 to X (the display), which is shorter than "ENTER RCL 0 +".  But user Werner from MoHP points out that "RCL 0 ENTER g x² +" is even shorter.
+Was originally using "RCL + 0" to add register 0 to X (the display), which is shorter than "ENTER RCL 0 +".  But MoHP user Werner points out that "RCL 0 ENTER g x² +" is even shorter.
 
 "f USER" puts the HP-15C into user mode, so that you can just hit A and B instead of g A or g B to start the program.
 
