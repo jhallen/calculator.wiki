@@ -37,7 +37,7 @@ Some tricks here:
                .64  B                                                                    4
 6.24  A                                                                                  5
 2  RCL*0  A                             (12.48=2* 6.24)                                  5
-2  RCL*0  A    .32  B                   (24.96=2*12.48)                                  8
+2  RCL*0  A    .32  B                   (24.96=2*12.48)                                  9
                .16  B                                                                    4
               1.32  B                                                                    5
 18.59  A                                                                                 6
@@ -46,9 +46,11 @@ Some tricks here:
               5.28  B                                                                    5
 ~~~~
 
-68 keystrokes are required for execution.
+69 keystrokes are required for execution.
 
-109 total keystrokes are required.
+Some tricks here: "2 RCL * 0" to enter the previous A, doubled.
+
+110 total keystrokes are required.
 
 # Calculator prompts method
 
