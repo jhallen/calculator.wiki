@@ -35,7 +35,7 @@ Total 28 keystrokes and screen touches for setup.
 "24.96   .16"   (A2)[EDIT][ / ][ 2 ][ENTER]                              5
 "24.96  1.32"   (A2)  1.32 [ENTER]                                       6
 "18.59  1.32"   (A1) 18.59 [ENTER]                                       7
-"17.63  1.32Total 65 keystrokes and screentouches for data entry and results display."   (A1) 17.63 [ENTER]                                       7
+"17.63  1.32"   (A1) 17.63 [ENTER]                                       7
 "17.63  2.64"   (A2)[EDIT][ * ][ 2 ][ENTER]                              5
 "17.63  5.28"   (A2)[EDIT][ * ][ 2 ][ENTER]                              5
 ~~~~
