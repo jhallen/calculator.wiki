@@ -47,6 +47,7 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="HP-48">HP-48S</a></ts><td>109</td>
 <tr><td><a href="TI-59">TI-59</a></ts><td>110</td>
 <tr><td><a href="HP-28">HP-28</a></ts><td>110</td>
+<tr><td><a href="Casio-fx-9750GII">Casio fx-9750GIII, fx-CG50</a></ts><td>111</td>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
 <tr><td><a href="Casio-fx-4500P">Casio fx-4500p</a></ts><td>126</td>
@@ -62,7 +63,6 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="TI-84-Plus">TI-84 Plus</a></ts><td>167</td>
 <tr><td><a href="Sharp-EL-W516T">Sharp EL-W516T</a></ts><td>168</td>
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GII</a></ts><td>168</td>
-<tr><td><a href="Casio-fx-9750GII">Casio fx-9750GIII, fx-CG50</a></ts><td>172</td>
 <tr><td><a href="TI-89">TI-89</a></ts><td>175</td>
 <tr><td><a href="Casio-fx-4000p">Casio fx-4000p / Radio Shack EC-4020</a></ts><td>176</td>
 <tr><td><a href="Sharp-EL-512">Sharp EL-512</a></ts><td>176</td>
