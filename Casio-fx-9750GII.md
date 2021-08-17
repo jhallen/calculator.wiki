@@ -4,6 +4,49 @@
 
 [Casio's sales page for fx-CG50 "PRIZM"](https://www.casio.com/products/calculators/graphing/fx-cg50prizm)
 
+# Spreadsheet method
+
+## Setup
+
+The idea is to use the spreadsheet app to calculate the numbers in place.  This is somewhat unsatisfying since you do not end up with all of the numbers entered into spreadsheet columns.
+
+~~~~
+Menu Right Right Right EXE          Enter spreadsheet app
+
+3.12 EXE                            First A number into A1
+2.56 EXE                            First B number into A2
+Shift = Alpha A 1 x^2 + Alpha A 1 - ln Alpha A 2 EXE
+                                    First equation
+Shift = ln Alpha A 2 x^2 EXE        Second equation
+Up Up Up                            Leave on A2
+F2                                  Leave on edit (so we can press Cell)
+~~~~
+
+43 keystrokes for setup.
+
+## Execution
+
+~~~~
+1 . 2 8 EXE Up
+. 6 4 EXE Up Up
+6 . 2 4 EXE Up
+Cell 2 * EXE Up    -> 1 2 . 4 8
+Cell 2 * EXE Up    -> 2 4 . 9 6 
+. 3 2 EXE Up
+. 1 6 EXE Up
+1 . 3 2 EXE Up Up
+1 8 . 5 9 EXE Up
+1 7 . 6 3 EXE
+2 . 6 4 EXE Up
+Cell 2 * EXE        -> 5 . 2 8
+~~~~
+
+68 keystrokes for execution.
+
+111 keystrokes total.
+
+# Prompting method
+
 ## Setup
 
 ~~~~
