@@ -8,7 +8,7 @@
 
 ## Setup
 
-The idea is to use the spreadsheet app to calculate the numbers in place.  This is somewhat unsatisfying since you do not end up with all of the numbers entered into spreadsheet columns.
+The idea is to use the spreadsheet application to calculate the numbers in place.  This is somewhat unsatisfying since you do not end up with all of the numbers entered into spreadsheet cells.
 
 ~~~~
 Menu Right Right Right EXE          Enter spreadsheet app
