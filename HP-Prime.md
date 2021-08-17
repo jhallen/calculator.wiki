@@ -6,7 +6,7 @@
 
 This solution is by Museum of HP Calculators Forums user C.Ret.
 
-The idea is to use the spreadsheet application to calculate the numbers in place. This is somewhat unsatisfying since you do not end up with all of the numbers entered into spreadsheet cells.
+The idea is to use the spreadsheet application to calculate the numbers in place. I think this is a somewhat unsatisfying since you do not end up with all of the numbers entered into spreadsheet cells for later reuse.  But other calculators do not save anything.
 
 ## Setup
 
