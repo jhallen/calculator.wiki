@@ -4,7 +4,9 @@
 
 # Spreadsheet solution
 
+This solution is by Museum of HP Calculators Forums user C.Ret.
 
+The idea is to use the spreadsheet application to calculate the numbers in place. This is somewhat unsatisfying since you do not end up with all of the numbers entered into spreadsheet cells.
 
 ## Setup
 
@@ -38,7 +40,9 @@ Total 28 keystrokes and screen touches for setup.
 "17.63  5.28"   (A2)[EDIT][ * ][ 2 ][ENTER]                              5
 ~~~~
 
-Total 65 keystrokes and screentouches for data entry and results display.
+65 keystrokes and screen touches for data entry and results display.
+
+93 keystrokes total.
 
 # Prompting solution
 
