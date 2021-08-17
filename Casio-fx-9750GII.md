@@ -90,7 +90,7 @@ The replay feature of these calculators is a little strange: you must hit AC (cl
 
 The newer calculators have the textbook entry and display methods.  This is nice, but when in this mode, you lose access to the programming features.
 
-The newer calculators have a spreadsheet application.  Naturally we could consider it for the benchmark: it will be slower because all data has to be entered first.  Here are some notes about it:
+The newer calculators have a spreadsheet application:
 
 * You can't enter a number and hit an arrow key, you must hit EXE after entering the cell contents, then the cursor moves to the next cell below.
 * To enter a formula into a cell, prefix it with =
