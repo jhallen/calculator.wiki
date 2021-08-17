@@ -42,6 +42,7 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 
 <table>
 <tr><th>Calculator</th><th>Score</th>
+<tr><td><a href="HP-Prime">HP Prime</a></ts><td>93</td>
 <tr><td><a href="HP-48">HP-48G</a></ts><td>107</td>
 <tr><td><a href="HP-15c">HP-15c</a></ts><td>109</td>
 <tr><td><a href="HP-48">HP-48S</a></ts><td>109</td>
@@ -59,7 +60,6 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="HP-35s">HP-35s (Algebraic mode)</a></ts><td>150</td>
 <tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>152</td>
 <tr><td><a href="HP-41c">HP-41c</a></ts><td>158</td>
-<tr><td><a href="HP-Prime">HP Prime</a></ts><td>166</td>
 <tr><td><a href="TI-84-Plus">TI-84 Plus</a></ts><td>167</td>
 <tr><td><a href="Sharp-EL-W516T">Sharp EL-W516T</a></ts><td>168</td>
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GII</a></ts><td>168</td>
