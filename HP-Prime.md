@@ -8,6 +8,8 @@ This solution is by Museum of HP Calculators Forums user C.Ret.
 
 The idea is to use the spreadsheet application to calculate the numbers in place. I think this is a somewhat unsatisfying since you do not end up with all of the numbers entered into spreadsheet cells for later reuse.  But other calculators do not save anything.
 
+The HP Prime's touchscreen helps with this benchmark: you can tap cells instead of having to enter "Alpha A 1".
+
 ## Setup
 
 [] and ( ) stand respectively for keystrokes and screen touches.
