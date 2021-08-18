@@ -3,6 +3,70 @@
 
 [fx-603p Manual](https://www.manualslib.com/manual/776976/Casio-Fx-603p.html)
 
+# User push solution
+
+User enters A and hits P0 or enters B and hits P1.  Each time the calculate shows the X and Y results on the display, then returns to display the just entered value.
+
+## Setup
+
+~~~~
+Mode Wrt P0    Enter A
+Min 0 1          Save A
+GSB P2           Call P2
+MR 0 1           Restore A
+
+Mode Wrt P1    Enter B
+Min 0 2          Save B
+GSB P2           Call P2
+MR 0 2           Restore B
+
+Mode Wrt P2    Equations
+MR 0 1         Calculate X
+Shift X^2
++
+MR 0 1
+-
+MR 0 2
+LN
+=
+Shift Pause    Show X result
+MR 0 2         Calculate Y
+Shift X^2
+LN
+Shift Pause    Show Y result
+
+Mode RUN
+~~~~
+
+52 keystrokes for setup.
+
+## Execution
+
+~~~~
+2 . 5 6 P1
+3 . 1 2 P0
+1 . 2 8 P1
+/ 2 = P1      B=.64
+6 . 2 4 P0
+* 2 = P0      A=12.48
+* 2 = P0      A=24.96
+. 3 2 P1
+/ 2 = P1      B=.16
+1 . 3 2 P1
+1 8 . 5 9 P0
+1 7 . 6 3 P0
+2 . 6 4 P1
+* 2 = P1      B=5.28
+~~~~
+
+66 keystrokes for execution
+
+118 total keystrokes.
+
+# Prompting solution
+
+Calculator prompts for A and B (showing previous values).
+
 ## Setup
 
 ~~~~
