@@ -38,7 +38,7 @@ Up Up Up                              Leave on A2
 
 104 keystrokes total.
 
-Nspire benefits from having a full keyboard.  But HP Prime is slightly better because its touchscreen allows you to enter cell coordinates by touching the cells.
+Nspire benefits from having a full keyboard.  But HP Prime is slightly better because its touchscreen allows you to enter cell coordinates by touching the cells.  The Nspire allows you to recall the current cell for editing, but this ends up not helping: the cursor is inconveniently positioned at the beginning of the number and even if you do modify it, the modified cell becomes a formula instead of a value (so .32/2 ends up in the cell instead of .16).
 
 # Programmed prompting solution
 
