@@ -1,5 +1,45 @@
 [TI's sales page for Nspire CX](https://education.ti.com/en/products/calculators/graphing-calculators/ti-nspire-cx)
 
+# Spreadsheet solution
+
+## Setup
+
+~~~~
+1 (New Document)
+4 (Add Spreadsheet)
+
+3 . 1 2 Enter                         First A
+2 . 5 6 Enter                         First B
+= A 1 X^2 + A 1 - Ctrl Ln A 2 Enter   X equation
+= Ctrl Ln A 2 X^2 Enter               Y equation
+Up Up Up                              Leave on A2
+~~~~
+
+35 keystrokes for setup.
+
+## Execution
+
+~~~~
+1 . 2 8 Enter Up
+. 6 4 Up
+6 . 2 4 Enter Up
+1 2 . 4 8 Enter Up
+2 4 . 9 6 Enter
+. 3 2 Enter Up
+. 1 6 Enter Up
+1 . 3 2 Up
+1 8 . 5 9 Enter Up
+1 7 . 6 3 Enter
+2 . 6 4 Enter Up
+5 . 2 8 Enter
+~~~~
+
+69 keystrokes for execution
+
+104 keystrokes total.
+
+# Programmed prompting solution
+
 ## Setup
 
 Before setup, you must be in a calculator document, not the scratchpad.  The reason is that you can not write programs from within the scratchpad.  Follow these steps:
