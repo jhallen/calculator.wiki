@@ -38,6 +38,8 @@ Up Up Up                              Leave on A2
 
 104 keystrokes total.
 
+HP Prime is slightly better because you can more easily modify numerically related cell contents.
+
 # Programmed prompting solution
 
 ## Setup
