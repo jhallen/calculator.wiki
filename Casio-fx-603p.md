@@ -5,7 +5,7 @@
 
 # User push solution
 
-User enters A and hits P0 or enters B and hits P1.  Each time the calculate shows the X and Y results on the display, then returns to display the just entered value.
+User enters A and hits P0 or enters B and hits P1.  Each time the calculator shows the X and Y results on the display, then returns to display the just entered value.
 
 ## Setup
 
