@@ -38,7 +38,7 @@ Up Up Up                              Leave on A2
 
 104 keystrokes total.
 
-HP Prime is slightly better because you can more easily modify numerically related cell contents.
+Nspire benefits from having a full keyboard.  But HP Prime is slightly better because its touchscreen allows you to enter cell coordinates by touching the cells.
 
 # Programmed prompting solution
 
