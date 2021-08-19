@@ -10,6 +10,8 @@ User enters A and hits P0 or enters B and hits P1.  Each time the calculator sho
 ## Setup
 
 ~~~~
+Mode PCL 2ndF MAC   Erase memories
+
 Mode Wrt P0    Enter A
 =                Complete
 Min EXP          Save A (in F)
@@ -39,7 +41,7 @@ Shift Pause    Show Y result
 Mode RUN
 ~~~~
 
-48 keystrokes for setup.
+52 keystrokes for setup.
 
 Tricks / Notes: normally you have to supply two digits for memories (after MR and MIN), but you can hit EXP key for quick access to register "F".
 
@@ -64,7 +66,7 @@ Tricks / Notes: normally you have to supply two digits for memories (after MR an
 
 61 keystrokes for execution
 
-109 total keystrokes.
+113 total keystrokes.
 
 # Prompting solution
 
