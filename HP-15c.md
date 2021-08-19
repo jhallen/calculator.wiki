@@ -3,7 +3,45 @@
 
 [HP-15C Manual](http://pocketcomputerworld.free.fr/Manuals/HP-15C.pdf)
 
-# User pushes method (fastest)
+# Even faster method
+
+by C.Ret.
+
+## Setup
+
+~~~~
+g P/R  f Clear PRGM                             4        [ g ][P/R][ f ][Clear PRGM]                                           Start new program
+RCL 1  ENTER  g x²  +  RCL 2  g LN  -  f PSE   13        [RCL][ 1 ][ENTER][ g ][x² ][ + ][RCL][ 2 ][ g ][LN ][ - ][ f ][PSE]   Display X = A+A²-LN(B)
+g LSTx  ENTER  +  f PSE                         6        [ g ][LSTx][ENTER][ + ][ f ][PSE]                                     Display Y = LN(B²)
+2  g P/R                                        3        [ 2 ][ g ][P/R]                                                        Put 2 in stack and switch back to run mode
+~~~~
+
+26 keystrokes for setup
+
+## Execution
+
+~~~~
+3,12  STO 1                                          6        [ 3 ][ . ][ 1 ][ 2 ][STO][ 1 ]        
+2,56  STO 2  R/S                                     7        [ 2 ][ . ][ 5 ][ 6 ][STO][ 2 ][R/S]                                                        
+STO/2  R/S                                           4        [STO][ / ][ 2 ][R/S]                                                                                
+STO/2  R/S                                           4        [STO][ / ][ 2 ][R/S]                                                                                
+STO*1  R/S                                           4        [STO][ * ][ 1 ][R/S]                                                                                
+STO*1  R/S                                           4        [STO][ * ][ 1 ][R/S]                                                                                
+STO*1  STO/2  R/S                                    7        [STO][ * ][ 1 ][STO][ / ][ 2 ][R/S]        
+STO/2  R/S                                           4        [STO][ / ][ 2 ][R/S]                                                                                 
+STO/2  R/S                                           4        [STO][ / ][ 2 ][R/S]                                                                                 
+1,32  STO 2  R/S                                     7        [ 1 ][ . ][ 3 ][ 2 ][STO][ 1 ][R/S]                                                        
+18,59  STO 1  R/S                                    8        [ 1 ][ 8 ][ . ][ 5 ][ 9 ][STO][ 1 ][R/S]                                                
+17,63  STO 1  R/S                                    8        [ 1 ][ 7 ][ . ][ 6 ][ 3 ][STO][ 1 ][R/S]                                                
+STO*2  R/S                                           4        [STO][ * ][ 2 ][R/S]                                                                                 
+STO*2  R/S                                           4        [STO][ * ][ 2 ][R/S]
+~~~~
+
+75 keystrokes
+
+Total of 101 keystrokes
+
+# User pushes method
 
 This was suggested by user C.Ret on the Museum of HP Calculators forums.  The idea is to have two entry points assigned to keys.  The user picks which number he wants to enter then hits the key to indicate which number it is, A or B (which triggers the program).
 
