@@ -11,11 +11,13 @@ User enters A and hits P0 or enters B and hits P1.  Each time the calculator sho
 
 ~~~~
 Mode Wrt P0    Enter A
+=                Complete
 Min 0 1          Save A
 GSB P2           Call P2
 MR 0 1           Restore A
 
 Mode Wrt P1    Enter B
+=                Complete
 Min 0 2          Save B
 GSB P2           Call P2
 MR 0 2           Restore B
@@ -38,7 +40,7 @@ Shift Pause    Show Y result
 Mode RUN
 ~~~~
 
-52 keystrokes for setup.
+54 keystrokes for setup.
 
 ## Execution
 
@@ -46,22 +48,22 @@ Mode RUN
 2 . 5 6 P1
 3 . 1 2 P0
 1 . 2 8 P1
-/ 2 = P1      B=.64
+/ 2 P1      B=.64
 6 . 2 4 P0
-* 2 = P0      A=12.48
-* 2 = P0      A=24.96
+* 2 P0      A=12.48
+* 2 P0      A=24.96
 . 3 2 P1
-/ 2 = P1      B=.16
+/ 2 P1      B=.16
 1 . 3 2 P1
 1 8 . 5 9 P0
 1 7 . 6 3 P0
 2 . 6 4 P1
-* 2 = P1      B=5.28
+* 2 P1      B=5.28
 ~~~~
 
-66 keystrokes for execution
+61 keystrokes for execution
 
-118 total keystrokes.
+115 total keystrokes.
 
 # Prompting solution
 
