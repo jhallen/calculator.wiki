@@ -61,6 +61,6 @@ ST* 02  R/S                 4        [STO][ * ][1/x][R/S]
 
 75 keystrokes for execution.
 
-This is using a feature of STO: If you supply an operator between store and the register, the value is operated into the register instead of simply stored there.
+This is using a feature of STO: If you supply an operator between store and the register, the value is operated into the register instead of simply stored there.  The program cleverly leaves 2 on the display so that it does not have to be entered.
 
 113 total keystrokes.
