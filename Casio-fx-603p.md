@@ -12,9 +12,9 @@ User enters A and hits P0 or enters B and hits P1.  Each time the calculator sho
 ~~~~
 Mode Wrt P0    Enter A
 =                Complete
-Min 0 1          Save A
+Min EXP          Save A (in F)
 GSB P2           Call P2
-MR 0 1           Restore A
+MR EXP           Restore A (from F)
 
 Mode Wrt P1    Enter B
 =                Complete
@@ -23,10 +23,9 @@ GSB P2           Call P2
 MR 0 2           Restore B
 
 Mode Wrt P2    Equations
-MR 0 1         Calculate X
-Shift X^2
+MR EXP         Calculate X
 +
-MR 0 1
+Shift X^2
 -
 MR 0 2
 LN
@@ -40,7 +39,9 @@ Shift Pause    Show Y result
 Mode RUN
 ~~~~
 
-54 keystrokes for setup.
+48 keystrokes for setup.
+
+Tricks / Notes: normally you have to supply two digits for memories (after MR and MIN), but you can hit EXP key for quick access to register "F".
 
 ## Execution
 
@@ -63,7 +64,7 @@ Mode RUN
 
 61 keystrokes for execution
 
-115 total keystrokes.
+109 total keystrokes.
 
 # Prompting solution
 
