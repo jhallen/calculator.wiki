@@ -45,13 +45,13 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="HP-Prime">HP Prime</a></ts><td>93</td>
 <tr><td><a href="TI-Nspire-CX">TI-Nspire CX</a></ts><td>104</td>
 <tr><td><a href="HP-48">HP-48G</a></ts><td>107</td>
+<tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>109</td>
 <tr><td><a href="HP-15c">HP-15c</a></ts><td>109</td>
 <tr><td><a href="HP-48">HP-48S</a></ts><td>109</td>
 <tr><td><a href="TI-59">TI-59</a></ts><td>110</td>
 <tr><td><a href="HP-28">HP-28</a></ts><td>110</td>
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GIII, fx-CG50</a></ts><td>111</td>
 <tr><td><a href="HP-41c">HP-41c</a></ts><td>113</td>
-<tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>115</td>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
 <tr><td><a href="Casio-fx-4500P">Casio fx-4500p</a></ts><td>126</td>
