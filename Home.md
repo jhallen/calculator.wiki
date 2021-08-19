@@ -50,6 +50,7 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="TI-59">TI-59</a></ts><td>110</td>
 <tr><td><a href="HP-28">HP-28</a></ts><td>110</td>
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GIII, fx-CG50</a></ts><td>111</td>
+<tr><td><a href="HP-41c">HP-41c</a></ts><td>113</td>
 <tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>118</td>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
@@ -59,7 +60,6 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>144</td>
 <tr><td><a href="HP-35s">HP-35s (RPN mode)</a></ts><td>148</td>
 <tr><td><a href="HP-35s">HP-35s (Algebraic mode)</a></ts><td>150</td>
-<tr><td><a href="HP-41c">HP-41c</a></ts><td>158</td>
 <tr><td><a href="TI-84-Plus">TI-84 Plus</a></ts><td>167</td>
 <tr><td><a href="Sharp-EL-W516T">Sharp EL-W516T</a></ts><td>168</td>
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GII</a></ts><td>168</td>
