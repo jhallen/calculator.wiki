@@ -2,7 +2,7 @@
 
 Check out the discussion about this on the [Museum of HP Calculators forum](https://www.hpmuseum.org/forum/thread-17338.html).
 
-This calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a better score.  How the benchmark is implemented on each calculator will give you a good idea of how refined the user interface it.
+This calculator benchmark measures how fast it makes you, not how fast the calculator works internally.  If the calculator's user interface makes you fast, then it gets a better score.  How the benchmark is implemented on each calculator will give you a good idea of how refined its user interface is.
 
 I've included a mix of currently for sale advanced scientific and graphing calculators as well as some classics.
 
