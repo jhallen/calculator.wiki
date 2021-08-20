@@ -27,15 +27,44 @@ Setup requires 44 keystrokes.
 
 ~~~~
 3 . 1 2 Enter
-2 . 5 6 Enter
-  Shows both result and loops
+2 . 5 6 Enter  Shows first results
+
+Alpha A Enter
+1 . 2 8 Enter  Shows second results
+
+Alpha A Enter
+. 6 4 Enter
+
+6 . 2 4 Enter
+Alpha B Enter
+
+Alpha A * 2 Enter
+. 3 2 Enter
+
+Alpha A Enter
+. 1 6 Enter
+
+Alpha A Enter
+1 . 3 2 Enter
+
+1 8 . 5 9 Enter
+Alpha B Enter
+
+1 7 . 6 3 Enter
+Alpha B Enter
+
+Alpha A Enter
+2 . 6 4 Enter
+
+Alpha A Enter
+5 . 2 8 Enter
 ~~~~
 
-Execution requires two keystrokes plus the numbers for each row.  All numbers have to be entered.
+91 keystrokes are required for execution.
 
-123 keystrokes are required for execution.
+You can enter expressions line Alpha A * 2 Enter, but it would be more efficient if A and B didn't need the prefix key.
 
-Total of 167 keystrokes.
+Total of 135 keystrokes.
 
 ## Comments
 
