@@ -40,9 +40,11 @@ Down 2 . 5 6 =
 
 Execution requires four keystrokes if only the first number has to be entered, or five keystrokes if both have to change or only the second has to change, plus the keystrokes needed to enter the numbers.  It is complicated like this because you use arrow keys to select which variable to modify, plus you must hit = after changing the number, and then a final = when you are done and want to evaluate the formulae.
 
-Execution requires 113 keystrokes.
+Two keystrokes can be saved by entering Alpha A * 2 in place of 12.48 and 24.96.
 
-Total is 126 keystrokes.
+Execution requires 111 keystrokes.
+
+Total is 124 keystrokes.
 
 ## Comments
 
