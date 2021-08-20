@@ -70,7 +70,7 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="Casio-fx-4000p">Casio fx-4000p / Radio Shack EC-4020</a></ts><td>152</td>
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GII</a></ts><td>156</td>
 <tr><td><a href="Sharp-EL-W516T">Sharp EL-W516T</a></ts><td>168</td>
+<tr><td><a href="Sharp-EL-506p">Sharp EL-506p, EL-501 and clones</a></ts><td>177</td>
 <tr><td><a href="Casio-fx-300MS-PLUS">Casio fx-300MS PLUS</a></ts><td>180</td>
 <tr><td><a href="TI-30x-Pro">TI-30X Pro, TI-36X Pro</a></ts><td>189</td>
-<tr><td><a href="Sharp-EL-506p">Sharp EL-506p, EL-501 and clones</a></ts><td>231</td>
 </table>
