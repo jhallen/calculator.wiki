@@ -35,11 +35,11 @@ Setup is 17 keystrokes.
 = (loop)
 ~~~~
 
-Execution requires four keystrokes per number pair, plus the keystrokes needed to enter the numbers.  Only numbers that have changed from the previous row have to be entered.
+Execution requires four keystrokes per number pair, plus the keystrokes needed to enter the numbers.  Only numbers that have changed from the previous row have to be entered.  For the case where A=12.48 is changed to A=24.96, you can enter 'Alpha A * 2' to save one keystroke.
 
-Execution requires 105 keystrokes.
+Execution requires 104 keystrokes.
 
-Total is 122 keystrokes.
+Total is 121 keystrokes.
 
 ## Comments
 
