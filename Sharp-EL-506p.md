@@ -8,24 +8,33 @@ There is no setup.
 ## Execution
 
 ~~~~
-3 . 1 2   First number
-X-M       Save it in memory
-X^2
+If B changes or both B and A change:
+
+3 . 1 2   A
 +
-RM        Recall first number
+x^2
 -
-2 . 5 6   Second number
+2 . 5 6   B
 X-M       Save it in memory
 ln
-=
+=         Shows X
 RM        Recall second number
 X^2
-ln
+ln        Shows Y
+
+If only A changes (no need to recalculate Y):
+
+3 . 1 2
++
+x^2
+-
+RM
+=
 ~~~~
 
-Execution requires 11 keystrokes per row, plus the keystrokes for the numbers themselves.
+Execution requires 9 keystrokes plus the numbers if B changes.  Execution requires 5 keystrokes if only A changes.
 
-231 total keystrokes.
+177 total keystrokes.
 
 ## Comments
 
