@@ -70,19 +70,71 @@ fx-9750GIII and fx-CG50 have to be in "line input" mode (instead of textbook mod
 ## Execution
 
 ~~~~
-EXE
 3 . 1 2 EXE
-2 . 5 6 EXE
-  Shows first answer
+2 . 5 6 EXE  Shows first X
+EXE          Shows first Y
+EXE          Repeat
+
+Alpha A EXE
+1 . 2 8 EXE  Shows second X
+EXE          Shows second Y
+EXE          Repeat
+
+Alpha A EXE
+. 6 4 EXE
 EXE
-  Shows second answer
+EXE
+
+6 . 2 4 EXE
+Alpha B EXE
+EXE
+EXE
+
+Alpha A * 2 EXE   12.48
+Alpha B EXE
+EXE
+EXE
+
+Alpha A * 2 EXE   24.96
+. 3 2 EXE
+EXE
+EXE
+
+Alpha A EXE
+. 1 6 EXE
+EXE
+EXE
+
+Alpha A EXE
+1 . 3 2 EXE
+EXE
+EXE
+
+1 8 . 5 9 EXE
+Alpha B EXE
+EXE
+EXE
+
+1 7 . 6 3 EXE
+Alpha B EXE
+EXE
+EXE
+
+Alpha A EXE
+2 . 6 4 ExE
+EXE
+EXE
+
+Alpha A EXE
+5 . 2 8 EXE
+EXE
+EXE
 ~~~~
+The prompts do not offer to retain the current variable value, but you can enter expressions into them.
 
-Execution requires 4 keystrokes per row, plus the keystrokes needed for the numbers.  All numbers have to be entered.
+Execution requires 123 keystrokes.
 
-Execution requires 135 keystrokes.
-
-Total of 168 keystrokes for fx-9750GII and 172 keystrokes for fx-9750GIII and fx-CG50
+Total of 156 keystrokes for fx-9750GII and 160 keystrokes for fx-9750GIII and fx-CG50
 
 ## Comments
 
