@@ -33,18 +33,70 @@ Setup is 29 keystrokes.
 
 ~~~~
 3 . 1 2 EXE
-2 . 5 6 EXE
-  Show first answer
+2 . 5 6 EXE  Shows first X
+EXE          Shows first Y
+EXE          Repeat
+
+Alpha A EXE
+1 . 2 8 EXE  Shows second X
+EXE          Shows second Y
+EXE          Repeat
+
+Alpha A EXE
+. 6 4 EXE
 EXE
-  Show second answer
-EXE (loop)
+EXE
+
+6 . 2 4 EXE
+Alpha B EXE
+EXE
+EXE
+
+Alpha A * 2 EXE   12.48
+Alpha B EXE
+EXE
+EXE
+
+Alpha A * 2 EXE   24.96
+. 3 2 EXE
+EXE
+EXE
+
+Alpha A EXE
+. 1 6 EXE
+EXE
+EXE
+
+Alpha A EXE
+1 . 3 2 EXE
+EXE
+EXE
+
+1 8 . 5 9 EXE
+Alpha B EXE
+EXE
+EXE
+
+1 7 . 6 3 EXE
+Alpha B EXE
+EXE
+EXE
+
+Alpha A EXE
+2 . 6 4 ExE
+EXE
+EXE
+
+Alpha A EXE
+5 . 2 8 EXE
+EXE
+EXE
+
 ~~~~
 
-Execution requires four keystrokes per number pair, plus the keystrokes needed to enter the numbers.  Unfortunately, the previous variable values are not shown and can not be retained: you must enter all of the numbers.
+Execution requires 123 keystrokes.
 
-Execution requires 147 keystrokes.
-
-Total is 176 keystrokes.
+Total is 152 keystrokes.
 
 ## Comments
 
