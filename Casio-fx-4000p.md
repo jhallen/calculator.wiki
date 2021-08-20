@@ -96,6 +96,8 @@ EXE
 
 Execution requires 123 keystrokes.
 
+It does not offer to keep the previous value, but you can enter an expression.
+
 Total is 152 keystrokes.
 
 ## Comments
