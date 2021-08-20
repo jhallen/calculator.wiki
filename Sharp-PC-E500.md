@@ -1,3 +1,7 @@
+[PC-E500 Wikipedia Page](https://en.wikipedia.org/wiki/Sharp_PC-E500S)
+
+From Museum of HP Calculators Forum user robve:
+
 ## Setup
 
 ~~~~
@@ -10,7 +14,7 @@
 ## Execution
 
 ~~~~
-BASIC]          1 enter RUN mode
+[BASIC]          1 enter RUN mode
 [PF1][ENTER]        2 run (function key 1 for RUN)
 3.12[ENTER]      5
 2.56[ENTER]      5 displays X and Y
