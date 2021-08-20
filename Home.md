@@ -53,6 +53,7 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GIII, fx-CG50</a></ts><td>111</td>
 <tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>113</td>
 <tr><td><a href="HP-41c">HP-41c</a></ts><td>113</td>
+<tr><td><a href="Sharp-PC-1211">Sharp PC-1211</a></ts><td>114</td>
 <tr><td><a href="TI-Voyage-200">TI Voyage 200</a></ts><td>121</td>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>122</td>
 <tr><td><a href="Casio-fx-991EX">Casio fx-991EX "Classwiz"</a></ts><td>126</td>
