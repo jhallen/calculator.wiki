@@ -6,50 +6,28 @@ TI-30X Pro "MathPrint" is not available in the US, but it's similar to TI-36X PR
 
 ## Setup for first equation
 
-~~~~
-X
-X^2
-+
-X
--
-ln
-X X   (hit twice for Y)
-~~~~
-
-8 keystrokes for setup.
-
-## Execution for first equation
+The expression evaluator can only accept one equation, so we use complex numbers: the real part is X and the imaginary part is Y.
 
 ~~~~
-2nd Eval Enter
+Mode Down Down Right Right Right Right Enter 2nd Quit    Fix 3: so we can see imaginary part w/o scrolling
+
+X x^2 + X - ln Y Y ) + i i i * ln Y Y x^2
+~~~~
+
+28 keystrokes for setup.
+
+## Execution
+
+~~~~
+2nd Expr-Eval Enter
 3 . 1 2 Enter
 2 . 5 6 Enter
   Shows answer
 ~~~~
 
-Execution of the first equation requires five keystrokes per row plus the keystrokes for the numbers.  Only numbers that change have to be entered.  Total keystrokes for first equation execution is 117.  Including setup it's 125.
+Execution requires five keystrokes per row plus the keystrokes for the numbers.  Only numbers that change have to be entered.  It saves keystrokes to enter "X * 2" to double the previous number.  Total keystrokes for execution is 112.
 
-## Setup for second equation
-
-~~~~
-ln
-X
-X^2
-~~~~
-
-Setup for second equation is just 3 keystrokes.
-
-## Execution for second equation
-
-~~~~
-2nd Eval Enter
-2 . 5 6 Enter
-  Shows answer
-~~~~
-
-Execution of the second equation requires four keystrokes per row.  Total keystrokes for second equation execution is 61.  Including setup it's 64.
-
-Total keystrokes for both is 189.
+Total of 140 keystrokes.
 
 ## Comments
 
