@@ -67,8 +67,8 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="HP-35s">HP-35s (RPN mode)</a></ts><td>148</td>
 <tr><td><a href="HP-35s">HP-35s (Algebraic mode)</a></ts><td>150</td>
 <tr><td><a href="Casio-fx-4000p">Casio fx-4000p / Radio Shack EC-4020</a></ts><td>152</td>
+<tr><td><a href="Casio-fx-9750GII">Casio fx-9750GII</a></ts><td>156</td>
 <tr><td><a href="Sharp-EL-W516T">Sharp EL-W516T</a></ts><td>168</td>
-<tr><td><a href="Casio-fx-9750GII">Casio fx-9750GII</a></ts><td>168</td>
 <tr><td><a href="Sharp-EL-512">Sharp EL-512</a></ts><td>176</td>
 <tr><td><a href="Casio-fx-300MS-PLUS">Casio fx-300MS PLUS</a></ts><td>181</td>
 <tr><td><a href="TI-30x-Pro">TI-30X Pro, TI-36X Pro</a></ts><td>189</td>
