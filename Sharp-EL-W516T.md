@@ -67,7 +67,6 @@ ln Alpha B x^2 =
 Up Up =
 Up Up =
 ~~~~
-8 keystrokes required when one number changes.  12 keystrokes required when both numbers change (in this case you have to hit 3 Ups instead of 2 before the =).
 
 128 keystrokes for execution of remaining 11 rows.
 
