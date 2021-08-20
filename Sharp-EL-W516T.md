@@ -34,7 +34,42 @@ Up Up =          Replay second equation
 Up Up =          Replay first equation
 Up Up =          Replay second equation
 
-etc.
+6.24 STO A
+Up Up =
+Up Up =
+
+12.48 STO A
+Up Up =
+Up Up =
+
+24.96 STO A
+.32 STO B
+Up Up Up =
+Up Up Up =
+
+.16 STO B
+Up Up =
+Up Up =
+
+1.32 STO B
+Up Up =
+Up Up =
+
+18.59 STO A
+Up Up =
+Up Up =
+
+17.63 STO A
+Up Up =
+Up Up =
+
+2.64 STO B
+Up Up =
+Up Up =
+
+5.28 STO B
+Up Up =
+Up Up =
 ~~~~
 8 keystrokes required when one number changes.  12 keystrokes required when both numbers change (in this case you have to hit 3 Ups instead of 2 before the =).
 
