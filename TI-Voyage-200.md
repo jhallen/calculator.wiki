@@ -1,7 +1,5 @@
 [Voyage 200 / TI-92 Plus Wikipedia Page](https://en.wikipedia.org/wiki/TI-92_series#Voyage_200)
 
-[https://paginas.fe.up.pt/~ntiec/wp-content/uploads/2015/04/Manual-Voyage-200.pdf](Voyage 200 Manual)
-
 ## Setup
 
 ~~~~
