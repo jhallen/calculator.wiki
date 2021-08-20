@@ -33,15 +33,39 @@ Up Up =                            Replay second equation
 . 6 4 Shift STO B Up Up =          Modify B, replay equation
 Up Up =                            Replay second
 
-etc.
+6 . 2 4 Shift STO A Up Up =
+Up Up =
 
+Alpha A * 2 Shift STO A Up Up =     12.48
+Up Up =
+
+Alpha A * 2 Shift STO A             24.96
+.32 Shift STO B
+Up Up Up =     24.96
+Up Up Up =
+
+.16 Shift STO B Up Up =
+Up Up =
+
+1.32 Shift STO B Up Up =
+Up Up =
+
+18.59 Shift STO A Up Up =
+Up Up =
+
+17.63 Shift STO A Up Up =
+Up Up =
+
+2.64 Shift STO B Up UP =
+Up Up =
+
+5.28 Shift STO B Up Up =
+Up Up =
 ~~~~
 
-It's 9 keystrokes every time a single number changes, or 13 keystrokes if both have to change.
+151 keystrokes for execution.
 
-152 keystrokes for execution.
-
-181 total keystrokes.
+180 total keystrokes.
 
 ## Comments
 
