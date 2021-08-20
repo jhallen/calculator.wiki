@@ -1,5 +1,7 @@
 [Sharp PC-1211 Wikipedia Page](https://en.wikipedia.org/wiki/Sharp_PC-1211)
 
+By user C.Ret on the Museum of HP Calculators forums.
+
 ## Setup
 
 ~~~~
