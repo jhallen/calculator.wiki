@@ -7,13 +7,25 @@
 ~~~~
 2nd LRN 1:    Enter learn mode, program 1:
 
-[x] 3 . 1 2   First number
-2nd STO 1
+2nd STO 1     Save A
 
-[x] 2 . 5 6   Second number
-2nd STO 2
+1             Calculate X
+Kn 1
+X^2
++
+Kn 1
+-
+Kn 2
+ln
+=
+2nd LRN       Done program 1
 
-1             First equation
+
+2nd LRN 2:    Enter learn mode, program 2:
+
+2nd STO 2     Save B
+
+1             Calculate X
 Kn 1
 X^2
 +
@@ -23,36 +35,59 @@ Kn 2
 ln
 =
 2nd Look
-
-1             Second equation
+1             Calculate Y
 Kn 2
 X^2
 ln
 
 2nd LRN       Exit learn
-1:            Start program
 ~~~~
 
-Setup requires 41 keystrokes and completes the first row.
+Setup requires 47 keystrokes.
 
 ## Execution
 
+Enter A then hit :1, it shows X.  Enter B then hit :2, it shows X then Y.
+
 ~~~~
-3 . 1 2 
-COMP
-2 . 5 6
-COMP
-  Shows irst answer
-COMP
-  Shows second answer
-COMP  (Loops)
+2 . 5 6 :2    Shows first X, incorrect
+ COMP         Shows first Y, correct
+
+3 . 1 2 :1    Shows first X
+
+1 . 2 8 :2    Shows second X
+ COMP         Shows second Y
+
+. 6 4 :2      Shows third X
+ COMP         Shows third Y
+
+6 . 2 4 :1    Shows fourth X (Y unchanged)
+
+1 2 . 4 8 :1  Shows fifth X (Y unchanged)
+
+2 4 . 9 6 :1  Shows sixth X (incorrect)
+. 3 2 :2      Shows sixth X
+ COMP         Shows sixth Y
+
+.16 :2
+ COMP
+
+1.32 :2
+ COMP
+
+18.59 :1
+
+17.63 :1
+
+2.64 :2
+ COMP
+
+5.28 :2
+ COMP
 ~~~~
+79 keystrokes for execution
 
-Each row requires four keystrokes plus the keystrokes for the numbers.  All numbers must be entered.
-
-Execution of the remaining 11 rows requires 135 keystrokes.
-
-Total is 176 keystrokes.
+126 keystrokes total
 
 ## Comments
 
