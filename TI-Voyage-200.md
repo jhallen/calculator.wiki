@@ -1,5 +1,7 @@
 [Voyage 200 / TI-92 Plus Wikipedia Page](https://en.wikipedia.org/wiki/TI-92_series#Voyage_200)
 
+From Museum of HP Calculators Forum user robve:
+
 ## Setup
 
 ~~~~
