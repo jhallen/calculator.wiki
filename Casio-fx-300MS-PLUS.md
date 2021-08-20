@@ -34,15 +34,13 @@ Up Up =                            Replay second equation
 Up Up =                            Replay second
 
 6 . 2 4 Shift STO A Up Up =
-Up Up =
 
-Alpha A * 2 Shift STO A Up Up =     12.48
-Up Up =
+Alpha A * 2 Shift STO A Up =        12.48
 
 Alpha A * 2 Shift STO A             24.96
 .32 Shift STO B
-Up Up Up =     24.96
-Up Up Up =
+Up Up = 
+ln Alpha B x^2 =
 
 .16 Shift STO B Up Up =
 Up Up =
@@ -51,21 +49,21 @@ Up Up =
 Up Up =
 
 18.59 Shift STO A Up Up =
-Up Up =
 
-17.63 Shift STO A Up Up =
-Up Up =
+17.63 Shift STO A Up =
 
-2.64 Shift STO B Up UP =
-Up Up =
+2.64 Shift STO B Up =
+ln Alpha B x^2 =
 
 5.28 Shift STO B Up Up =
 Up Up =
 ~~~~
 
-151 keystrokes for execution.
+138 keystrokes for execution.
 
-180 total keystrokes.
+Usually we recall the two equations from history, but if only A changes we only recall the equation for X.  The equation for Y ends up far back in the history, so it's shorter to re-enter it.  Instead of entering all numbers, we can double the previous number.
+
+167 total keystrokes.
 
 ## Comments
 
