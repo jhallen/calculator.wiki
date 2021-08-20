@@ -62,6 +62,7 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="Casio-fx-5800P">Casio fx-5800p</a></ts><td>126</td>
 <tr><td><a href="Sharp-EL-512">Sharp EL-512</a></ts><td>126</td>
 <tr><td><a href="HP-71b">HP-71b</a></ts><td>135</td>
+<tr><td><a href="TI-30x-Pro">TI-30X Pro, TI-36X Pro</a></ts><td>140</td>
 <tr><td><a href="TI-84-Plus">TI-84 Plus</a></ts><td>143</td>
 <tr><td><a href="HP-33s">HP-33s (RPN mode)</a></ts><td>143</td>
 <tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>144</td>
@@ -72,5 +73,4 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GII</a></ts><td>156</td>
 <tr><td><a href="Casio-fx-300MS-PLUS">Casio fx-300MS PLUS</a></ts><td>167</td>
 <tr><td><a href="Sharp-EL-506p">Sharp EL-506p, EL-501 and clones</a></ts><td>177</td>
-<tr><td><a href="TI-30x-Pro">TI-30X Pro, TI-36X Pro</a></ts><td>189</td>
 </table>
