@@ -3,6 +3,66 @@
 
 [HP-15C Manual](http://pocketcomputerworld.free.fr/Manuals/HP-15C.pdf)
 
+# Faster yet again
+
+by Werner
+
+## Setup
+
+A in register 1
+B in register 2
+
+This program has three entry points:
+
+A  Calculate and display X and Y
+B  Divide B by 2 and display X and Y
+R/S Multiply A by 2 and display X and Y
+
+~~~~
+ (2)  g P/R
+ (2)  f Clear PGM
+ (4)    2 STO x 1
+ (2)    GTO A
+ (3)  f LBL B
+ (4)    2 STO / 2
+ (3)  f LBL A
+ (2)    RCL 1
+ (1)    ENTER
+ (2)  g X^2
+ (1)    +
+ (2)    RCL 2
+ (2)  g LN
+ (1)    -
+ (2)  f PSE
+ (2)  g LSTX
+ (1)    ENTER
+ (1)    +
+ (2) g P/R
+ (2) f USER
+~~~~
+
+41 keystrokes for setup.
+
+## Execution
+
+~~~~
+(13)  3.12 STO 1 2.56 STO 2 A    3.12 2.56
+( 1)  B                          3.12 1.28
+( 1)  B                          3.12  .64
+( 1)  R/S                        6.24  .64
+( 1)  R/S                       12.48  .64
+( 2)  R/S B                     24.96  .32
+( 1)  B                         24.96  .16
+( 7)  1.32 STO 2 A              24.96 1.32
+( 8)  18.59 STO 1 A             18.59 1.32
+( 8)  17.63 STO 1 A             17.64 1.32
+( 5)  2 STO x 2 A               17.64 2.64
+( 1)  B                         17.64 5.28
+~~~~
+49 keystrokes for execution
+
+Total of 90 keystrokes.
+
 # Even faster method
 
 by C.Ret.
