@@ -38,7 +38,10 @@ Alpha A Enter
 6 . 2 4 Enter
 Alpha B Enter
 
-Alpha A * 2 Enter
+Alpha A * 2 Enter   12.48
+Alpha B Enter
+
+Alpha A * 2 Enter   24.96
 . 3 2 Enter
 
 Alpha A Enter
@@ -60,11 +63,11 @@ Alpha A Enter
 5 . 2 8 Enter
 ~~~~
 
-91 keystrokes are required for execution.
+99 keystrokes are required for execution.
 
 You can enter expressions line Alpha A * 2 Enter, but it would be more efficient if A and B didn't need the prefix key.
 
-Total of 135 keystrokes.
+Total of 143 keystrokes.
 
 ## Comments
 
