@@ -7,7 +7,7 @@ GTO . .           To program top
 
 Rshift PRGM       Enter programming mode
 
-Rshift LBL A ENTER     Enter label for program
+Rshift LBL A      Enter label for program
 
 Lshift INPUT A    Prompt for first number
 
@@ -39,7 +39,7 @@ Rshift PRGM       Exit programming mode
 XEQ A ENTER       Run program
 ~~~~
 
-Algebraic mode setup requires 48 keystrokes.
+Algebraic mode setup requires 47 keystrokes.
 
 ## Setup (RPN mode)
 
@@ -88,10 +88,12 @@ RPN setup requires 42 keystrokes.
 
 Execution requires 2 keystrokes per row, plus the keystrokes for the numbers. Only numbers which have changes have to be entered.
 
-Execution requires 81 keystrokes.
+You can type RCL A * 2 instead of 12.48 and 24.96 to save two keystrokes.
 
-Total of 129 keystrokes for algebraic mode.
-Total of 123 keystrokes for RPN mode.
+Execution requires 79 keystrokes.
+
+Total of 126 keystrokes for algebraic mode.
+Total of 121 keystrokes for RPN mode.
 
 ## Comments
 
