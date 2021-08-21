@@ -82,10 +82,12 @@ RPN setup requires 38 keystrokes.
 
 Execution requires 2 keystrokes per row, plus the keystrokes for the numbers. Only numbers which have changes have to be entered.
 
-Execution requires 81 keystrokes.
+You can enter RCL A * 2 in place of 12.48 and 24.96 to save two keystrokes.
 
-Total of 120 keystrokes for algebraic mode.
-Total of 119 keystrokes for RPN mode.
+Execution requires 79 keystrokes.
+
+Total of 119 keystrokes for algebraic mode.
+Total of 118 keystrokes for RPN mode.
 
 ## Comments
 
