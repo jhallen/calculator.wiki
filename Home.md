@@ -50,13 +50,13 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="Sharp-PC-E500">Sharp PC-E500</a></ts><td>106</td>
 <tr><td><a href="HP-48">HP-48G</a></ts><td>107</td>
 <tr><td><a href="HP-48">HP-48S</a></ts><td>109</td>
+<tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>109</td>
 <tr><td><a href="HP-28">HP-28</a></ts><td>110</td>
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GIII, fx-CG50</a></ts><td>111</td>
 <tr><td><a href="HP-41c">HP-41c</a></ts><td>113</td>
 <tr><td><a href="Sharp-PC-1211">Sharp PC-1211</a></ts><td>114</td>
 <tr><td><a href="HP-33s">HP-33s (RPN mode)</a></ts><td>117</td>
 <tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>118</td>
-<tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>120</td>
 <tr><td><a href="TI-89">TI Voyage 200</a></ts><td>121</td>
 <tr><td><a href="HP-35s">HP-35s (RPN mode)</a></ts><td>121</td>
 <tr><td><a href="TI-89">TI-89</a></ts><td>124</td>
