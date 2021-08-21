@@ -14,19 +14,18 @@ Lshift INPUT A    Prompt for first number
 Lshift INPUT B    Prompt for second number
 
 RCL A             First formula
-X^2
 +
-RCL A
+X^2
 -
 RCL B
 LN
 ENTER
-R/S
+Rshift PSE
 
 RCL B             Second formula
 ^2
 LN
-R/S
+Rshift PSE
 
 Lshift GTO A      Loop
 
@@ -52,18 +51,18 @@ Lshift INPUT A    Prompt for first number
 Lshift INPUT B    Prompt for second number
 
 RCL A             First formula
+Enter
 X^2
-RCL A
 +
 RCL B
+LN
 -
-LN
-R/S
+Rshift PSE
 
-RCL B             Second formula
-^2
-LN
-R/S
+LASTx             Second formula
+ENTER
++
+Rshift PSE
 
 Lshift GTO A      Loop
 
@@ -78,19 +77,15 @@ RPN setup requires 38 keystrokes.
 
 ~~~~
 3 . 1 2 R/S
-2 . 5 6 R/S
-  Shows first answer
-R/S
-  Shows second answer
-R/S
+2 . 5 6 R/S  -> Shows first row answers
 ~~~~
 
-Execution requires 4 keystrokes per row, plus the keystrokes for the numbers. Only numbers which have changes have to be entered.
+Execution requires 2 keystrokes per row, plus the keystrokes for the numbers. Only numbers which have changes have to be entered.
 
-Execution requires 105 keystrokes.
+Execution requires 81 keystrokes.
 
-Total of 144 keystrokes for algebraic mode.
-Total of 143 keystrokes for RPN mode.
+Total of 120 keystrokes for algebraic mode.
+Total of 119 keystrokes for RPN mode.
 
 ## Comments
 
