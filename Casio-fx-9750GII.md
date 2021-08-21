@@ -49,92 +49,80 @@ Cell 2 * EXE        -> 5 . 2 8
 
 # Prompting method
 
+Write a small program right in "Run/Mat" mode.  Use complex numbers to display two answers at once.
+
 ## Setup
 
 ~~~~
 Shift Setup F2 Exit             Put calculator in line I/O mode (fx-CG50 and fx-9750 GIII)
 
-Shift Prgm F4 -> Alpha A F6 F5  Enter: ?->A:  (input A)
+Shift Prgm F4 -> X F6 F5        Enter: ?->X:  (input X)
 Shift Prgm F4 -> Alpha B F6 F5  Enter: ?->B:  (input B)
 
-Alpha A x^2 + Alpha A -
-ln Alpha B Shift Prgm F5        Enter: A^2+A-ln(B) Triangle   (display first answer)
-
-ln Alpha B x^2                  Enter: ln(B^2   (display second answer)
+X x^2 + X - ln Alpha B Shift +
+Shift i ln Alpha B X^2
 ~~~~
 
-Setup for fx-9750GII requires 33 keystrokes.
+Setup for fx-9750GII requires 31 keystrokes.
 
-fx-9750GIII and fx-CG50 have to be in "line input" mode (instead of textbook mode), so require four more keystrokes for a total of 37.
+fx-9750GIII and fx-CG50 have to be in "line input" mode (instead of textbook mode), so require four more keystrokes for a total of 35.
 
 ## Execution
 
 ~~~~
 3 . 1 2 EXE
-2 . 5 6 EXE  Shows first X
-EXE          Shows first Y
+2 . 5 6 EXE  Shows first row answers
 EXE          Repeat
 
-Alpha A EXE
+X EXE
 1 . 2 8 EXE  Shows second X
-EXE          Shows second Y
 EXE          Repeat
 
-Alpha A EXE
+X EXE
 . 6 4 EXE
 EXE
-EXE
 
-6 . 2 4 EXE
+X * 2 EXE     6.24
 Alpha B EXE
 EXE
-EXE
 
-Alpha A * 2 EXE   12.48
+X * 2 EXE     12.48
 Alpha B EXE
 EXE
-EXE
 
-Alpha A * 2 EXE   24.96
+X * 2 EXE     24.96
 . 3 2 EXE
 EXE
-EXE
 
-Alpha A EXE
+X EXE
 . 1 6 EXE
 EXE
-EXE
 
-Alpha A EXE
+X EXE
 1 . 3 2 EXE
-EXE
 EXE
 
 1 8 . 5 9 EXE
 Alpha B EXE
 EXE
-EXE
 
 1 7 . 6 3 EXE
 Alpha B EXE
 EXE
-EXE
 
-Alpha A EXE
+X EXE
 2 . 6 4 ExE
 EXE
-EXE
 
-Alpha A EXE
+X EXE
 5 . 2 8 EXE
-EXE
 EXE
 ~~~~
 The prompts do not offer to retain the current variable value, but you can enter expressions into them.
 
-Execution requires 123 keystrokes.
+Execution requires 102 keystrokes.
 
-Total of 156 keystrokes for fx-9750GII and 160 keystrokes for fx-9750GIII and fx-CG50
+Total of 133 keystrokes for fx-9750GII and 137 keystrokes for fx-9750GIII and fx-CG50
 
 ## Comments
 
