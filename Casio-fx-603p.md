@@ -5,7 +5,7 @@
 
 # User push solution
 
-User enters A and hits P0 or enters B and hits P1.  Each time the calculator shows the X and Y results on the display, then returns to display the just entered value.
+User enters A and hits P0 or enters B and hits P1.  Each time the calculator shows the X and Y results on the display, then returns with A*2 on the display.  You also ca hit P4 to halve B.
 
 ## Setup
 
@@ -13,16 +13,19 @@ User enters A and hits P0 or enters B and hits P1.  Each time the calculator sho
 Mode PCL 2ndF MAC   Erase memories
 
 Mode Wrt P0    Enter A
-=                Complete
 Min EXP          Save A (in F)
 GSB P2           Call P2
-MR EXP           Restore A (from F)
 
 Mode Wrt P1    Enter B
-=                Complete
 Min 0 2          Save B
 GSB P2           Call P2
-MR 0 2           Restore B
+
+Mode Wrt P4    Halve B
+MR 0 2
+/
+2
+=
+GSB P1
 
 Mode Wrt P2    Equations
 MR EXP         Calculate X
@@ -37,36 +40,36 @@ MR 0 2         Calculate Y
 Shift X^2
 LN
 Shift Pause    Show Y result
+MR EXP         Leave A * 2
+*
+2
+=
 
 Mode RUN
 ~~~~
-
-52 keystrokes for setup.
+61 keystrokes for setup.
 
 Tricks / Notes: normally you have to supply two digits for memories (after MR and MIN), but you can hit EXP key for quick access to register "F".
 
 ## Execution
 
 ~~~~
-2 . 5 6 P1
-3 . 1 2 P0
-1 . 2 8 P1
-/ 2 P1      B=.64
-6 . 2 4 P0
-* 2 P0      A=12.48
-* 2 P0      A=24.96
-. 3 2 P1
-/ 2 P1      B=.16
-1 . 3 2 P1
-1 8 . 5 9 P0
-1 7 . 6 3 P0
-2 . 6 4 P1
-* 2 P1      B=5.28
+2 . 5 6 P1 3 . 1 2 P0     3.12 2.56
+P4                        3.12 1.28
+P4                        3.12  .64
+P0                        6.24  .64
+P0                       12.48  .64
+P4 P0                    24.96  .32
+P4                       24.96  .16
+1 . 3 2 P1               24.96 1.32
+1 8 . 5 9 P0             18.59 1.32
+1 7 . 6 3 P0             17.63 1.32
+2 . 6 4 P1               17.63 2.64
+5 . 2 8 P1               17.63 5.28
 ~~~~
+44 keystrokes for execution
 
-61 keystrokes for execution
-
-113 total keystrokes.
+105 total keystrokes.
 
 # Prompting solution
 
