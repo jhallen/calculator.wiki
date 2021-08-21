@@ -42,13 +42,13 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 
 <table>
 <tr><th>Calculator</th><th>Score</th>
+<tr><td><a href="TI-59">TI-59</a></ts><td>87</td>
 <tr><td><a href="HP-15c">HP-15c</a></ts><td>90</td>
 <tr><td><a href="HP-Prime">HP Prime</a></ts><td>93</td>
 <tr><td><a href="TI-Nspire-CX">TI-Nspire CX</a></ts><td>104</td>
 <tr><td><a href="Sharp-PC-E500">Sharp PC-E500</a></ts><td>106</td>
 <tr><td><a href="HP-48">HP-48G</a></ts><td>107</td>
 <tr><td><a href="HP-48">HP-48S</a></ts><td>109</td>
-<tr><td><a href="TI-59">TI-59</a></ts><td>110</td>
 <tr><td><a href="HP-28">HP-28</a></ts><td>110</td>
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GIII, fx-CG50</a></ts><td>111</td>
 <tr><td><a href="Casio-fx-603p">Casio fx-603p</a></ts><td>113</td>
