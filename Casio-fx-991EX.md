@@ -79,7 +79,7 @@ The fx-991EX has a spreadsheet application.  Here are some notes about it:
 
 ### Things I don't like
 
-I has some complex number support, but can not calculate e^(1+i).
+It has some complex number support, but can not calculate e^(1+i).  Complex numbers are shown on a single line, so you often have to scroll to see the entire number.  fx-115ESPLUS2 splits them across two lines.
 
 The black plastic makes it difficult to read the dark red and blue key labels.  The back is now curved so often the calculator rocks around when pressing buttons (the feet are not long enough).
 
