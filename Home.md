@@ -54,6 +54,8 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="Casio-fx-9750GII">Casio fx-9750GIII, fx-CG50</a></ts><td>111</td>
 <tr><td><a href="HP-41c">HP-41c</a></ts><td>113</td>
 <tr><td><a href="Sharp-PC-1211">Sharp PC-1211</a></ts><td>114</td>
+<tr><td><a href="HP-33s">HP-33s (RPN mode)</a></ts><td>119</td>
+<tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>120</td>
 <tr><td><a href="Casio-fx-115ES-PLUS2">Casio fx-115ES PLUS2</a></d><td>120</td>
 <tr><td><a href="TI-89">TI Voyage 200</a></ts><td>121</td>
 <tr><td><a href="TI-89">TI-89</a></ts><td>124</td>
@@ -64,8 +66,6 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="HP-71b">HP-71b</a></ts><td>135</td>
 <tr><td><a href="TI-30x-Pro">TI-30X Pro, TI-36X Pro</a></ts><td>140</td>
 <tr><td><a href="TI-84-Plus">TI-84 Plus</a></ts><td>143</td>
-<tr><td><a href="HP-33s">HP-33s (RPN mode)</a></ts><td>143</td>
-<tr><td><a href="HP-33s">HP-33s (Algebraic mode)</a></ts><td>144</td>
 <tr><td><a href="HP-35s">HP-35s (RPN mode)</a></ts><td>148</td>
 <tr><td><a href="HP-35s">HP-35s (Algebraic mode)</a></ts><td>150</td>
 <tr><td><a href="Casio-fx-4000p">Casio fx-4000p / Radio Shack EC-4020</a></ts><td>152</td>
