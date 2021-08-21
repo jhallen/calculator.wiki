@@ -9,6 +9,8 @@ By using complex numbers we can display both results on the screen at once.
 ## Setup
 
 ~~~~
+Mode 2      Complex mode
+
 Alpha A     First equation (real)
 X^2
 +
@@ -25,7 +27,7 @@ X^2
 
 CALC        Formula evaluation
 ~~~~
-18 keystrokes
+20 keystrokes
 
 ## Execution
 
@@ -40,7 +42,7 @@ Execution requires three keystrokes per number pair, plus the keystrokes needed 
 
 Execution requires 91 keystrokes.
 
-Total of 109 keystrokes.
+Total of 111 keystrokes.
 
 # First attempt
 
@@ -89,7 +91,7 @@ This non-programmable calculator retains some features from Casio's past program
 
 ### Things I like
 
-"Calc" has very nice automatic prompting.  It prompts with both the variable names and previous values.  When results are displayed, it shows the formula that generated them.
+"Calc" has very nice automatic prompting.  It prompts with both the variable names and previous values.  When results are displayed, it shows the formula that generated them.  "Calc" works for complex numbers.
 
 Although this is a cheap plastic calculator, I like the white plastic.  It makes the labels easy to read.
 
@@ -100,6 +102,8 @@ This calculator has support for exact value arithmetic, including fractions, pri
 This calculator supports complex numbers, numeric integration, differentiation and a solver.
 
 This calculator has many functions, but very few are buried in menus.  They are all on the keys.  Notable exceptions include constants and conversions.
+
+Complex numbers are displayed across two lines so that you do not have to scroll.
 
 ### Things I don't like
 
