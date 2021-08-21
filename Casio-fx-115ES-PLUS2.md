@@ -2,6 +2,48 @@
 
 [Casio's sales page for fx-115ES PLUS2](https://www.casioeducation.com/products/calculators/fraction-and-scientific/fx-115esplus2)
 
+# Using complex numbers
+
+By using complex numbers we can display both results on the screen at once.
+
+## Setup
+
+~~~~
+Alpha A     First equation (real)
+X^2
++
+Alpha A
+-
+ln
+Alpha B
+)
++
+i
+ln          Second equation (imaginary)
+Alpha B
+X^2
+
+CALC        Formula evaluation
+~~~~
+18 keystrokes
+
+## Execution
+
+~~~~
+3 . 1 2 =
+2 . 5 6 =
+  Shows both answers
+= (loop)
+~~~~
+
+Execution requires three keystrokes per number pair, plus the keystrokes needed to enter the numbers.  Only numbers that have changed from the previous row have to be entered.  You can enter 'Alpha A * 2' instead of 12.48 and 24.96 to save two keystrokes.
+
+Execution requires 91 keystrokes.
+
+Total of 109 keystrokes.
+
+# First attempt
+
 ## Setup
 
 ~~~~
