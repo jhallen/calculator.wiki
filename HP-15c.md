@@ -10,12 +10,15 @@ by Werner
 ## Setup
 
 A in register 1
+
 B in register 2
 
 This program has three entry points:
 
 A  Calculate and display X and Y
+
 B  Divide B by 2 and display X and Y
+
 R/S Multiply A by 2 and display X and Y
 
 ~~~~
