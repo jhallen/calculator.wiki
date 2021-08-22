@@ -79,3 +79,7 @@ EXE x * 2 EXE                     17.63 5.28
 # Comments
 
 As you type in Python keywords, the calculator offers to complete them for you- you hit OK to complete.  If you don't want the completed keyword, you have to hit Left Right to cancel the auto-complete.
+
+The main calculator is not fast for data entry applications like this benchmark.  For example, to set a variable you have to type "3.12 shift -> alpha a EXE".
+
+It does have fairly complete complex number support.  For example "e^(i+1)" prints e*cos(180/pi)+e*sin(180/pi)*i ~= 1.469 + 2.287i.  You do have to scroll the screen to see the entire answer.
