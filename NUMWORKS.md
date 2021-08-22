@@ -28,11 +28,11 @@ alpha p OK alpha s alpha t alpha r OK
 x Left Right Right + alpha "
 shift > alpha " Right EXE
 
-alpha alpha i f space c : x alpha     20    if c:x=eval(c)
+alpha alpha i f space c : x alpha     20     if c:x=eval(c)
 shift = alpha e alpha v OK alpha c
 Right EXE
 
-alpha p alpha r OK alpha a x^2 +      22    print(a**2+a-log(x),log(x**2))
+alpha p alpha r OK alpha a x^2 +      22     print(a**2+a-log(x),log(x**2))
 alpha a - ln x Left Right Right ,
 ln x x^2
 
