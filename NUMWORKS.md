@@ -9,7 +9,7 @@ Down Down Right OK                    4  Enter Python
 Down Down Down Down OK                5  Add a script
 a OK OK                               3  Name script a, start editing
 
-alpha a shift = 3.12 EXE              9  a=3.12      Create variables before they are used in str(a), str(x)
+alpha a shift = 3.12 EXE              9  a=3.12      Create variables before they are used
 x shift = 2.56 EXE                    8  x=2.56
 
 alpha w OK alpha shift T OK : EXE     9  while True:
@@ -32,8 +32,8 @@ alpha alpha i f space c : x alpha     20    if c:x=eval(c)
 shift = alpha e alpha v OK alpha c
 Right EXE
 
-alpha p alpha r OK alpha a x^2 + alpha  22    print(a**2+a-log(x),log(x**2))
-a - ln x Left Right Right ,
+alpha p alpha r OK alpha a x^2 +      22    print(a**2+a-log(x),log(x**2))
+alpha a - ln x Left Right Right ,
 ln x x^2
 
 OK                                     1  Exit editor
