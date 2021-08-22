@@ -73,5 +73,5 @@ The score is the number of keystrokes needed to compute the transformed numbers 
 <tr><td><a href="Sharp-EL-W516T">Sharp EL-W516T</a></ts><td>155</td>
 <tr><td><a href="Casio-fx-300MS-PLUS">Casio fx-300MS PLUS</a></ts><td>167</td>
 <tr><td><a href="Sharp-EL-506p">Sharp EL-506p, EL-501 and clones</a></ts><td>177</td>
-<tr><td><a href="NUMWORKS">NUMWORKS</a></ts><td>197</td>
+<tr><td><a href="NUMWORKS">NUMWORKS</a></ts><td>192</td>
 </table>
