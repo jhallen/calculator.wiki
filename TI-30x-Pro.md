@@ -41,6 +41,8 @@ Supports textbook equation entry and display, and has exact results as well as d
 
 It retains history when powered off.
 
+The history on this calculator is more versatile than the replay feature of Casio calculators:  Once you have selected an item from history, hit '=' to copy it to the edit buffer.  This allows you to insert a history item into your current equation.
+
 The built-in constants have descriptions, symbols and units!
 
 The built-in unit conversions have descriptions.
