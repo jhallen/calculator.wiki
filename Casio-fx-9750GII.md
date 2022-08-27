@@ -1,8 +1,8 @@
-[Casio's sales page for fx-9750GII](https://www.casio.com/products/calculators/graphing/fx-9750gii)
+[Casio's sales page for fx-9750GII](https://www.casio.com/intl/scientific-calculators/product.FX-9750GII/)
 
-[Casio's sales page for fx-9750GIII](https://www.casio.com/products/calculators/graphing/fx-9750giiiwe)
+[Casio's sales page for fx-9750GIII](https://www.casio.com/us/scientific-calculators/product.FX-9750GIII-WE/)
 
-[Casio's sales page for fx-CG50 "PRIZM"](https://www.casio.com/products/calculators/graphing/fx-cg50prizm)
+[Casio's sales page for fx-CG50 "PRIZM"](https://www.casio.com/us/scientific-calculators/product.FX-CG50/)
 
 # Spreadsheet method
 
