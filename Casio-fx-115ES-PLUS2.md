@@ -1,6 +1,6 @@
 # Casio fx-115ES PLUS2
 
-[Casio's sales page for fx-115ES PLUS2](https://www.casioeducation.com/products/calculators/fraction-and-scientific/fx-115esplus2)
+[Casio's sales page for fx-115ES PLUS2](https://www.casio.com/us/scientific-calculators/product.FX-115ESPLUS-2/)
 
 # Using complex numbers
 
